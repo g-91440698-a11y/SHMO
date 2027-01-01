@@ -1,13 +1,13 @@
 # SHMO — Progress tracker
-SHMO-LOG-020 | 2027-01-01 | Blueprint V1.16 | Matriks V1.2 | Simulator V0.0 | Sasaran V0.1
+SHMO-LOG-026 | 2027-01-01 | Blueprint V1.19 | Matriks V1.2 | Simulator V0.0 | Sasaran V0.1
 
-CP00 COMPLETED (5/5) · CP01 IN PROGRESS (3/6) · CP02–CP10 NOT STARTED
+CP00 COMPLETED (5/5) · CP01 COMPLETED (6/6) · CP02–CP10 NOT STARTED
 
-8/74 (10.8%) · Ujian simulator 0/15 (NOT RUN)
+11/74 (14.9%) · Ujian simulator 0/15 (NOT RUN)
 
-Sebelum pengesahan akhir, CP01.04 IN PROGRESS (7/8, 87.5%). CP01.04.4–CP01.04.7 COMPLETED. Commit dan push pertama disahkan. CP01.04.8 IN PROGRESS untuk mengesahkan penyegerakan empat dokumen yang dikemas kini selepas push pertama.
+CP01.04 COMPLETED (8/8). CP01.05 COMPLETED (10/10). CP01.06 COMPLETED (12/12). Prototaip persekitaran V0.1 disahkan dalam Chrome pada macOS. Simulator kekal V0.0. CP02 NOT STARTED.
 
-**Sasaran bersyarat** — Hanya jika semua semakan akhir lulus, CP01.04.8 menjadi PASSED, CP01.04 COMPLETED (8/8, 100%), CP01 4/6 (66.7%) dan projek 9/74 (12.2%). Rujuk SHMO-TASK-005-REPORT untuk keputusan akhir.
+Semasa penyediaan SHMO-TASK-008, penyegerakan commit ketiga masih menunggu pengesahan. Hanya enam dokumen induk, sepuluh fail aplikasi dan [daftar ujian pelayar](docs/checkpoints/CP01.06/REGISTER.md) diluluskan untuk penerbitan. Semua 34 tangkapan skrin dan 10 fail JSON mentah kekal tempatan. Keputusan penyegerakan direkodkan dalam SHMO-TASK-008-REPORT.
 
 [x] menandakan tugasan selesai. Bukti CP01.01–CP01.03 direkodkan dalam SHMO-LOG-009 hingga SHMO-LOG-011. Penasihat projek dalam ChatGPT telah menyemak tangkapan skrin sejarah. Codex tidak menyemaknya secara bebas.
 
@@ -22,9 +22,9 @@ Sebelum pengesahan akhir, CP01.04 IN PROGRESS (7/8, 87.5%). CP01.04.4–CP01.04.
 - [x] Sediakan akses Codex
 - [x] Sediakan akaun GitHub
 - [x] Cipta repository SHMO
-- [ ] Sediakan struktur folder
-- [ ] Sediakan Three.js
-- [ ] Uji aplikasi asas pada pelayar
+- [x] Sediakan struktur folder
+- [x] Sediakan Three.js
+- [x] Uji aplikasi asas pada pelayar
 
 ## Perincian CP01.04 — Sediakan struktur folder
 Subtugasan ini tidak menambah jumlah 74 tugasan.
@@ -38,7 +38,41 @@ Subtugasan ini tidak menambah jumlah 74 tugasan.
 | CP01.04.5 | Mulakan Git tempatan | COMPLETED | SHMO-LOG-016 · SHMO-TASK-002-REPORT |
 | CP01.04.6 | Sambungkan remote GitHub | COMPLETED | SHMO-LOG-018 · SHMO-TASK-003-REPORT |
 | CP01.04.7 | Commit dan push pertama | COMPLETED | SHMO-LOG-020 · SHMO-TASK-004-REPORT |
-| CP01.04.8 | Sahkan penyegerakan | IN PROGRESS | SHMO-TASK-005 |
+| CP01.04.8 | Sahkan penyegerakan | COMPLETED | SHMO-LOG-022 · SHMO-TASK-005-REPORT |
+
+## Perincian CP01.05 — Three.js dan Vite
+Sepuluh subtugasan ini dikira sebagai satu tugasan dalam baseline 74.
+
+| ID | Subtugasan | Status | Bukti SHMO-TASK-006 |
+|---|---|---|---|
+| CP01.05.1 | Blueprint V1.17 dan LOG-021–022 | PASSED | CP01.04 ditutup berdasarkan SHMO-TASK-005-REPORT |
+| CP01.05.2 | Node.js dan npm | PASSED | 26.14.0 LTS dan 11.21.3, arm64 |
+| CP01.05.3 | Keserasian pakej | PASSED | Metadata npm stabil, lesen MIT dan syarat Node dipenuhi |
+| CP01.05.4 | package.json | PASSED | ES modules, versi tepat dan tiga skrip npm |
+| CP01.05.5 | .gitignore | PASSED | git check-ignore mengesahkan output dan fail persekitaran diabaikan |
+| CP01.05.6 | Vite | PASSED | npm exec -- vite --version → 8.4.6 |
+| CP01.05.7 | Three.js | PASSED | npm ls --depth=0 → three@0.188.0 |
+| CP01.05.8 | Struktur folder | PASSED | src dan public/assets dengan tiga folder aset |
+| CP01.05.9 | Paparan 3D minimum | PASSED | Kod dan kompilasi disemak, paparan pelayar NOT RUN |
+| CP01.05.10 | Binaan produksi | PASSED | npm run build → 0, HTML, CSS dan JS disahkan |
+
+## CP01.06 — Ujian pelayar
+Lihat docs/checkpoints/CP01.06/REGISTER.md. Subtugasan ini tidak menambah baseline 74.
+
+| ID | Skop dan bukti | Status |
+|---|---|---|
+| CP01.06.1 | Blueprint V1.18 · LOG-023–024 | PASSED |
+| CP01.06.2 | Pelayan pembangunan · BT-01 | PASSED |
+| CP01.06.3 | Localhost · BT-02 | PASSED |
+| CP01.06.4 | WebGL · BT-03 | PASSED |
+| CP01.06.5 | Paparan 3D · BT-04–06 | PASSED |
+| CP01.06.6 | Animasi dan gerakan terhad · BT-07–08 | PASSED |
+| CP01.06.7 | Saiz paparan · BT-09 | PASSED |
+| CP01.06.8 | Konsol dan pemulihan · BT-10–11 | PASSED |
+| CP01.06.9 | Prestasi · BT-12 | PASSED |
+| CP01.06.10 | Pratonton produksi · BT-13 | PASSED |
+| CP01.06.11 | Bukti tangkapan skrin · BT-14 | PASSED |
+| CP01.06.12 | Audit penutupan · BT-15 dan 26/26 kriteria | PASSED |
 
 ## CP02 — Stadium dan trek
 - [ ] Bina persekitaran stadium 3D

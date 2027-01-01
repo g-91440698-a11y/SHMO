@@ -1,5 +1,40 @@
 # SHMO — Changelog
 
+## 2027-01-01 — Blueprint V1.19 / SHMO-TASK-008
+Semasa penyediaan SHMO-TASK-008, penyegerakan commit ketiga masih menunggu pengesahan. Hanya enam dokumen induk, sepuluh fail aplikasi dan [daftar ujian pelayar](docs/checkpoints/CP01.06/REGISTER.md) diluluskan untuk penerbitan. Semua 34 tangkapan skrin dan 10 fail JSON mentah kekal tempatan. Keputusan penyegerakan direkodkan dalam SHMO-TASK-008-REPORT.
+
+### SHMO-LOG-026
+Penasihat projek menyemak teks SHMO-TASK-007-REPORT tanpa memeriksa sendiri tangkapan skrin tempatan. Laporan mencatat 26/26 kriteria, 15/15 ujian pelayar dan 12/12 subtugasan CP01.06 lulus. Project Owner menerima laporan, meluluskan SHMO-TASK-007 dan mengesahkan CP01.06 serta CP01 COMPLETED. ISSUE-005 dan ISSUE-006 RESOLVED. WATCH-001 MONITORING. Binaan semula 118 ms, saiz JavaScript kekal 546,658 bait. Tiada ujian pelayar baharu.
+
+### SHMO-LOG-025
+Project Owner menerima SHMO-TASK-006-REPORT, meluluskan SHMO-TASK-006 dan CP01.05 COMPLETED, membenarkan Blueprint V1.18, LOG-023–024 dan SHMO-TASK-007 serta meluluskan ISSUE-004 RESOLVED dan WATCH-001 MONITORING.
+
+## 2027-01-01 — Blueprint V1.18 / SHMO-TASK-007
+SHMO-TASK-007 · Chrome pada macOS ARM64, WebGL 2 melalui Apple M1. Ujian awal menemukan kotak 2 × 2 × 4 akibat argumen kedalaman yang tertinggal dan permintaan favicon 404. src/main.js kini menggunakan dimensi 2 × 2 × 2, empat segmen dan jejari 0.09. index.html menggunakan ikon data kosong. Binaan dan ujian diulang. Pelayan pembangunan dan pratonton memberi HTTP 200. Binaan produksi keluar dengan kod 0 (116 ms). BT-01 hingga BT-15 lulus. Bukti tempatan di `docs/checkpoints/CP01.06/`. Tiada ujian peranti mudah alih fizikal atau ujian simulator.
+
+CP01.04 COMPLETED (8/8). CP01.05 COMPLETED (10/10). CP01.06 COMPLETED (12/12). Prototaip persekitaran V0.1 disahkan dalam Chrome pada macOS. Simulator kekal V0.0. CP02 NOT STARTED.
+
+Perubahan SHMO-TASK-006 dan SHMO-TASK-007 masih tempatan, belum dikomit atau diselaraskan ke GitHub.
+
+### SHMO-LOG-024
+Penasihat projek menyemak SHMO-TASK-006-REPORT (23/23 kriteria dilaporkan lulus, 10/10 subtugasan). Project Owner kemudian menerima laporan, meluluskan SHMO-TASK-006 dan mengesahkan CP01.05 COMPLETED.
+
+### SHMO-LOG-023
+Project Owner meluluskan SHMO-TASK-005, mengesahkan CP01.04 dan CP01.04.8 COMPLETED serta membenarkan Blueprint V1.17, LOG-021–022, SHMO-TASK-006 dan CP01.05. ISSUE-001 hingga ISSUE-003 RESOLVED. CP01 4/6, projek 9/74 (12.2%).
+
+## 2027-01-01 — Blueprint V1.17 / SHMO-TASK-006
+CP01.04 COMPLETED (8/8). CP01.05 PASSED (10/10), menunggu penerimaan Project Owner. Prototaip persekitaran V0.1 berjaya dibina. CP01.06 NOT STARTED. Paparan pelayar belum diuji dan simulator kekal V0.0.
+
+Perubahan SHMO-TASK-006 masih tempatan, belum dikomit atau diselaraskan ke GitHub.
+
+Node.js 26.14.0 LTS (arm64), npm 11.21.3, Vite 8.4.6 dan Three.js 0.188.0. Kedua-dua pakej langsung berlesen MIT. `npm install` berjaya, `npm audit` melaporkan 0 kerentanan. `npm run build` keluar dengan kod 0. JavaScript 546.65 kB (gzip 135.24 kB) melebihi ambang amaran 500 kB. Nilai masa muat semasa CP01.06. Semakan Node mengesahkan kedudukan kubus selepas pembetulan berdasarkan sempadan geometri, pautan aset relatif dan mesej ralat apabila WebGL disimulasikan gagal. Tiada ujian pelayar.
+
+### SHMO-LOG-022
+Penasihat projek menyemak SHMO-TASK-005-REPORT. Semua 18 kriteria lulus. CP01.04.8 PASSED. Project Owner kemudian menerima laporan, meluluskan SHMO-TASK-005 dan mengesahkan CP01.04.8 serta CP01.04 COMPLETED (8/8).
+
+### SHMO-LOG-021
+Project Owner menerima SHMO-TASK-004-REPORT, meluluskan SHMO-TASK-004 dan CP01.04.7 serta membenarkan Blueprint V1.16, penyelarasan LOG-019 dan LOG-020, commit dan push dokumentasi kedua, SHMO-TASK-005, CP01.04.8 dan penutupan bersyarat CP01.04. ISSUE-001 hingga ISSUE-003 RESOLVED. CP01.04 7/8 (87.5%), projek 8/74 (10.8%).
+
 ## 2027-01-01 — Blueprint V1.16 / SHMO-LOG-020
 Penasihat projek menyemak SHMO-TASK-004-REPORT. Kesemua 14 kriteria penerimaan lulus. Project Owner kemudian menerima laporan, meluluskan SHMO-TASK-004 dan mengesahkan CP01.04.7 COMPLETED. Project Owner membenarkan SHMO-TASK-005 untuk menyelaraskan dokumentasi dan menutup CP01.04 jika semua kriteria dipenuhi.
 
