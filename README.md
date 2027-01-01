@@ -1,15 +1,17 @@
 # SHMO — Simulator Hakim Masa Olahraga
 Projek latihan 100m, 8 lorong, jam randik fizikal. Tiada aplikasi boleh dijalankan lagi.
 
-SHMO-100M | 2027-01-01 | SHMO-LOG-018
+SHMO-100M | 2027-01-01 | SHMO-LOG-020
 
-Blueprint V1.15 | Matriks V1.2 | Simulator V0.0 | Sasaran V0.1
+Blueprint V1.16 | Matriks V1.2 | Simulator V0.0 | Sasaran V0.1
 
 CP00 COMPLETED (5/5) · CP01 IN PROGRESS (3/6) · CP02–CP10 NOT STARTED
 
 8/74 (10.8%) · Ujian simulator 0/15 (NOT RUN)
 
-CP01.04 IN PROGRESS (6/8, 75%). CP01.04.4–CP01.04.6 COMPLETED. CP01.04.7 IN PROGRESS. Commit dan push pertama menunggu pengesahan.
+Sebelum pengesahan akhir, CP01.04 IN PROGRESS (7/8, 87.5%). CP01.04.4–CP01.04.7 COMPLETED. Commit dan push pertama disahkan. CP01.04.8 IN PROGRESS untuk mengesahkan penyegerakan empat dokumen yang dikemas kini selepas push pertama.
+
+**Sasaran bersyarat** — Hanya jika semua semakan akhir lulus, CP01.04.8 menjadi PASSED, CP01.04 COMPLETED (8/8, 100%), CP01 4/6 (66.7%) dan projek 9/74 (12.2%). Rujuk SHMO-TASK-005-REPORT untuk keputusan akhir.
 
 ## Dokumen
 - [Master Blueprint](MASTER_BLUEPRINT.md): sumber kebenaran projek.

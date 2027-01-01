@@ -1,11 +1,13 @@
 # SHMO — Progress tracker
-SHMO-LOG-018 | 2027-01-01 | Blueprint V1.15 | Matriks V1.2 | Simulator V0.0 | Sasaran V0.1
+SHMO-LOG-020 | 2027-01-01 | Blueprint V1.16 | Matriks V1.2 | Simulator V0.0 | Sasaran V0.1
 
 CP00 COMPLETED (5/5) · CP01 IN PROGRESS (3/6) · CP02–CP10 NOT STARTED
 
 8/74 (10.8%) · Ujian simulator 0/15 (NOT RUN)
 
-CP01.04 IN PROGRESS (6/8, 75%). CP01.04.4–CP01.04.6 COMPLETED. CP01.04.7 IN PROGRESS. Commit dan push pertama menunggu pengesahan.
+Sebelum pengesahan akhir, CP01.04 IN PROGRESS (7/8, 87.5%). CP01.04.4–CP01.04.7 COMPLETED. Commit dan push pertama disahkan. CP01.04.8 IN PROGRESS untuk mengesahkan penyegerakan empat dokumen yang dikemas kini selepas push pertama.
+
+**Sasaran bersyarat** — Hanya jika semua semakan akhir lulus, CP01.04.8 menjadi PASSED, CP01.04 COMPLETED (8/8, 100%), CP01 4/6 (66.7%) dan projek 9/74 (12.2%). Rujuk SHMO-TASK-005-REPORT untuk keputusan akhir.
 
 [x] menandakan tugasan selesai. Bukti CP01.01–CP01.03 direkodkan dalam SHMO-LOG-009 hingga SHMO-LOG-011. Penasihat projek dalam ChatGPT telah menyemak tangkapan skrin sejarah. Codex tidak menyemaknya secara bebas.
 
@@ -35,8 +37,8 @@ Subtugasan ini tidak menambah jumlah 74 tugasan.
 | CP01.04.4 | Audit dan selaraskan dokumentasi | COMPLETED | SHMO-LOG-014 · SHMO-TASK-001-REPORT |
 | CP01.04.5 | Mulakan Git tempatan | COMPLETED | SHMO-LOG-016 · SHMO-TASK-002-REPORT |
 | CP01.04.6 | Sambungkan remote GitHub | COMPLETED | SHMO-LOG-018 · SHMO-TASK-003-REPORT |
-| CP01.04.7 | Commit dan push pertama | IN PROGRESS | SHMO-TASK-004 |
-| CP01.04.8 | Sahkan penyegerakan | NOT STARTED | — |
+| CP01.04.7 | Commit dan push pertama | COMPLETED | SHMO-LOG-020 · SHMO-TASK-004-REPORT |
+| CP01.04.8 | Sahkan penyegerakan | IN PROGRESS | SHMO-TASK-005 |
 
 ## CP02 — Stadium dan trek
 - [ ] Bina persekitaran stadium 3D

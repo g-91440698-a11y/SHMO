@@ -1,13 +1,15 @@
-# SHMO-100M — Master Blueprint V1.15
-Tarikh 1 Januari 2027 | Pemilik: Project Owner | SHMO-LOG-018
+# SHMO-100M — Master Blueprint V1.16
+Tarikh 1 Januari 2027 | Pemilik: Project Owner | SHMO-LOG-020
 
-Blueprint V1.15 | Matriks V1.2 | Simulator V0.0 | Sasaran V0.1
+Blueprint V1.16 | Matriks V1.2 | Simulator V0.0 | Sasaran V0.1
 
 CP00 COMPLETED (5/5) · CP01 IN PROGRESS (3/6) · CP02–CP10 NOT STARTED
 
 8/74 (10.8%) · Ujian simulator 0/15 (NOT RUN)
 
-CP01.04 IN PROGRESS (6/8, 75%). CP01.04.4–CP01.04.6 COMPLETED. CP01.04.7 IN PROGRESS. Commit dan push pertama menunggu pengesahan.
+Sebelum pengesahan akhir, CP01.04 IN PROGRESS (7/8, 87.5%). CP01.04.4–CP01.04.7 COMPLETED. Commit dan push pertama disahkan. CP01.04.8 IN PROGRESS untuk mengesahkan penyegerakan empat dokumen yang dikemas kini selepas push pertama.
+
+**Sasaran bersyarat** — Hanya jika semua semakan akhir lulus, CP01.04.8 menjadi PASSED, CP01.04 COMPLETED (8/8, 100%), CP01 4/6 (66.7%) dan projek 9/74 (12.2%). Rujuk SHMO-TASK-005-REPORT untuk keputusan akhir.
 
 ## Aliran kerja tempatan
 Codex → Local SHMO directory → Git → GitHub → GitHub Pages
@@ -77,6 +79,8 @@ SHMO-LOG-008 hingga SHMO-LOG-013 bertarikh 2027-01-01. Penasihat projek dalam Ch
 | SHMO-LOG-016 | V1.14 | 2027-01-01 · Penasihat projek menyemak SHMO-TASK-002-REPORT. CP01.04.5 memenuhi kriteria penerimaan. Project Owner kemudian menerima laporan, meluluskan SHMO-TASK-002 dan mengesahkan CP01.04.5 COMPLETED. | SHMO-TASK-002-REPORT |
 | SHMO-LOG-017 | V1.15 | 2027-01-01 · Project Owner menerima SHMO-TASK-002-REPORT, meluluskan SHMO-TASK-002 dan CP01.04.5 serta membenarkan penyelarasan SHMO-LOG-015 dan SHMO-LOG-016, Blueprint V1.14, SHMO-TASK-003 dan CP01.04.6. ISSUE-001 RESOLVED, ISSUE-002 OPEN. CP01.04 5/8 (62.5%), projek 8/74 (10.8%). | Kebenaran Project Owner |
 | SHMO-LOG-018 | V1.15 | 2027-01-01 · Penasihat projek menyemak SHMO-TASK-003-REPORT. Kesemua 11 kriteria penerimaan lulus. Project Owner kemudian menerima laporan, meluluskan SHMO-TASK-003 dan mengesahkan CP01.04.6 COMPLETED. | SHMO-TASK-003-REPORT dan semakan penasihat |
+| SHMO-LOG-019 | V1.16 | 2027-01-01 · Project Owner menerima SHMO-TASK-003-REPORT, meluluskan SHMO-TASK-003 dan CP01.04.6, serta membenarkan Blueprint V1.15, penyelarasan SHMO-LOG-017 dan SHMO-LOG-018, SHMO-TASK-004 dan CP01.04.7. | Kebenaran Project Owner |
+| SHMO-LOG-020 | V1.16 | 2027-01-01 · Penasihat projek menyemak SHMO-TASK-004-REPORT. Kesemua 14 kriteria penerimaan lulus. Project Owner kemudian menerima laporan, meluluskan SHMO-TASK-004 dan mengesahkan CP01.04.7 COMPLETED. | SHMO-TASK-004-REPORT dan semakan penasihat |
 
 ### SHMO-LOG-014 — Keputusan pemilik
 Penasihat projek menyemak SHMO-TASK-001-REPORT sebelum Project Owner menerima laporan dan meluluskan SHMO-TASK-001 serta penutupan CP01.04.4. Project Owner membenarkan penggantian nama peribadi dengan “Project Owner” dan pelaksanaan CP01.04.5.
@@ -91,10 +95,18 @@ Project Owner membenarkan penyelarasan SHMO-LOG-015 dan SHMO-LOG-016, Blueprint 
 ### SHMO-LOG-018 — Bukti sejarah
 Menurut SHMO-TASK-003-REPORT dan semakan penasihat, URL fetch dan push bagi `origin` sepadan dengan repositori SHMO yang diluluskan. Cabang tempatan kekal `main`. Semakan baca sahaja `git ls-remote origin` berjaya dengan kod keluar 0 tanpa rujukan atau sejarah luar jangka. Tiada fail dimasukkan ke indeks dan tiada commit, fetch, pull atau push dilakukan. Blueprint V1.14 disahkan, SHMO-LOG-015 dan SHMO-LOG-016 diselaraskan dan kedua-dua dokumen terlindung kekal sama. CP01.04 6/8 (75%), CP01 3/6 (50%), projek 8/74 (10.8%), ujian simulator 0/15 (NOT RUN).
 
+### SHMO-LOG-019 — Syarat penerbitan
+Project Owner meluluskan ISSUE-003 sebagai RESOLVED, membenarkan identiti Git tempatan menggunakan Project Owner dan alamat noreply GitHub yang disahkan serta mewajibkan audit privasi sebelum penerbitan awam. CP01.04 6/8 (75%), projek 8/74 (10.8%).
+
+### SHMO-LOG-020 — Bukti sejarah
+Menurut SHMO-TASK-004-REPORT dan semakan penasihat, Blueprint V1.15 disahkan dan SHMO-LOG-017 serta SHMO-LOG-018 diselaraskan. Identiti Git tempatan ditetapkan dan disahkan sebagai Project Owner dengan alamat noreply GitHub yang disahkan. Audit privasi repositori awam lulus. ISSUE-001, ISSUE-002 dan ISSUE-003 RESOLVED.
+
+Commit pertama `e90aac2f717f080624c198f4f73029005bc3f2fa` dengan mesej `docs: initialize SHMO master documentation` merangkumi tepat enam dokumen yang dibenarkan. Commit dan push pertama ke `origin/main` masing-masing berjaya dengan kod keluar 0. Hash tempatan dan jauh sepadan, akses tulis GitHub disahkan dan `main` menjejaki `origin/main`. Empat dokumen dikemas kini selepas push dan belum dikomit ketika laporan itu disediakan. CP01.04 7/8 (87.5%), CP01 3/6 (50%), projek 8/74 (10.8%), ujian simulator 0/15 (NOT RUN).
+
 ## Daftar isu
 - **ISSUE-001 — RESOLVED**. Dalam SHMO-TASK-002, ralat awal `.git: Operation not permitted` diatasi dengan kebenaran pelaksanaan lebih tinggi yang diluluskan. Git berjaya dimulakan.
-- **ISSUE-002 — RESOLVED**. Dalam SHMO-TASK-002, `user.name` belum ditetapkan dan `user.email` telah ditetapkan. Kesesuaian alamat asal untuk penerbitan awam belum disahkan. Project Owner membenarkan identiti tempatan bagi SHMO. Dalam SHMO-TASK-004, identiti tempatan, pengarang dan pembuat commit disahkan menggunakan Project Owner dan alamat noreply GitHub yang diluluskan.
-- **ISSUE-003 — RESOLVED**. Dalam SHMO-TASK-003, `git ls-remote origin` gagal dengan kod 128 (`Could not resolve host: github.com`). Percubaan kedua dengan akses rangkaian terhad yang diluluskan berjaya dengan kod 0 tanpa rujukan. Project Owner meluluskan penyelesaian ini.
+- **ISSUE-002 — RESOLVED**. Dalam SHMO-TASK-002, `user.name` belum ditetapkan dan `user.email` telah ditetapkan. Kesesuaian alamat asal untuk penerbitan awam belum disahkan. Project Owner membenarkan identiti tempatan bagi SHMO. Dalam SHMO-TASK-004, identiti tempatan, pengarang dan pembuat commit disahkan menggunakan Project Owner dan alamat noreply GitHub yang diluluskan. Konfigurasi global tidak berubah.
+- **ISSUE-003 — RESOLVED**. Dalam SHMO-TASK-003, `git ls-remote origin` gagal dengan kod 128 (`Could not resolve host: github.com`). Percubaan kedua dengan akses rangkaian terhad yang diluluskan berjaya dengan kod 0 tanpa rujukan. Project Owner meluluskan penyelesaian ini. Sambungan seterusnya dan push pertama berjaya.
 
 ## Keputusan LOG-007 (sejarah sebelum penerimaan di SHMO-LOG-008)
 5/74 tugasan ditanda berdasarkan dokumentasi dan pengesahan pemilik (6.8%); 0 ujian teknikal. CP00: 5/5 checklist, menunggu penerimaan batasan audit (Manual Timekeeping Guidelines tambahan belum diperoleh; tiada semakan portal bebas). CP00 belum ditutup secara formal; CP01 NOT STARTED. Seterusnya pemilik terima baseline skop teras dan batasan, kemudian setup repo dan uji aplikasi asas. Tiada commit atau penerbitan dibuat.
