@@ -1,15 +1,27 @@
 # SHMO — Progress tracker
-SHMO-LOG-026 | 2027-01-01 | Blueprint V1.19 | Matriks V1.2 | Simulator V0.0 | Sasaran V0.1
+SHMO-LOG-040 | 2027-01-02 | Blueprint V1.26 | Matriks V1.2 | Simulator V0.0 | Garis dasar persekitaran V0.2
 
-CP00 COMPLETED (5/5) · CP01 COMPLETED (6/6) · CP02–CP10 NOT STARTED
+CP00 COMPLETED (5/5) · CP01 COMPLETED (6/6) · CP02 COMPLETED (6/6) · CP03–CP10 NOT STARTED
 
-11/74 (14.9%) · Ujian simulator 0/15 (NOT RUN)
+Teknikal 17/74 (23.0%) · Diluluskan 17/74 (23.0%) · Ujian simulator 0/15 (NOT RUN)
 
-CP01.04 COMPLETED (8/8). CP01.05 COMPLETED (10/10). CP01.06 COMPLETED (12/12). Prototaip persekitaran V0.1 disahkan dalam Chrome pada macOS. Simulator kekal V0.0. CP02 NOT STARTED.
+CP01.04 COMPLETED (8/8). CP01.05 COMPLETED (10/10). CP01.06 COMPLETED (12/12). Prototaip persekitaran V0.1 disahkan dalam Chrome pada macOS. Simulator kekal V0.0.
 
-Semasa penyediaan SHMO-TASK-008, penyegerakan commit ketiga masih menunggu pengesahan. Hanya enam dokumen induk, sepuluh fail aplikasi dan [daftar ujian pelayar](docs/checkpoints/CP01.06/REGISTER.md) diluluskan untuk penerbitan. Semua 34 tangkapan skrin dan 10 fail JSON mentah kekal tempatan. Keputusan penyegerakan direkodkan dalam SHMO-TASK-008-REPORT.
+CP02.01–CP02.06 COMPLETED. Project Owner menerima TASK-014 dan menutup CP02. Environment Prototype V0.2 — Approved Technical Baseline. TASK-015 ialah tugas tambahan untuk menyimpan garis dasar tanpa mengubah jumlah 74 tugas. CP03 NOT STARTED.
 
-[x] menandakan tugasan selesai. Bukti CP01.01–CP01.03 direkodkan dalam SHMO-LOG-009 hingga SHMO-LOG-011. Penasihat projek dalam ChatGPT telah menyemak tangkapan skrin sejarah. Codex tidak menyemaknya secara bebas.
+TASK-014 · [Laporan dimensi V1.0](docs/SHMO_DIMENSIONAL_VERIFICATION_REPORT.md) · [Daftar CP02.06](docs/checkpoints/CP02.06/REGISTER.md). Lapan ukuran 100 m tepat, 16 sentuhan pad, 220/220 ujian, 24/24 semakan pelayar, 22/22 subtugasan dan 96/96 kriteria lulus. WATCH-001 MONITORING.
+
+SHMO-TASK-013 · Lapan set blok dan 16 titik sentuhan geometri siap. Lulus 154/154 ujian automatik, 22/22 ujian pelayar, 20/20 subtugasan dan 84/84 kriteria teknikal. WATCH-001 MONITORING. Lihat [daftar CP02.05](docs/checkpoints/CP02.05/REGISTER.md).
+
+SHMO-TASK-012 · Garisan putih, lapan nombor dan metadata ukuran siap. Lulus 108/108 ujian automatik, 20/20 ujian pelayar, 19/19 subtugasan dan 72/72 kriteria teknikal. WATCH-001 MONITORING. Lihat [daftar CP02.04](docs/checkpoints/CP02.04/REGISTER.md).
+
+SHMO-TASK-011 · Lapan lorong nominal 1.22 m ditakrifkan dalam ruang tanpa garisan rasmi. Lulus 70/70 ujian automatik, 16/16 ujian pelayar, 17/17 subtugasan dan 61/61 kriteria teknikal. WATCH-001 MONITORING. Lihat [daftar CP02.03](docs/checkpoints/CP02.03/REGISTER.md).
+
+SHMO-TASK-010 · Trek terakota 120 × 9.76 m merangkumi 3 m sebelum mula, 100 m larian dan 17 m selepas penamat. Lulus 38/38 ujian automatik, 14/14 ujian pelayar, 15/15 subtugasan dan 48/48 kriteria teknikal. WATCH-001 MONITORING. Lihat [daftar CP02.02](docs/checkpoints/CP02.02/REGISTER.md).
+
+SHMO-TASK-009 · 18/18 ujian automatik (SP01–15, G01–03) dan 14/14 ujian pelayar stadium lulus. Binaan 129 ms, JavaScript 549,613 bait (+2,955), gzip 136.90 kB. WATCH-001 MONITORING, satu amaran melebihi 500 kB. Lihat [daftar CP02.01](docs/checkpoints/CP02.01/REGISTER.md). Bukti mentah kekal tempatan.
+
+[x] menandakan kemajuan teknikal. Penerimaan rasmi direkodkan berasingan. Bukti CP01.01–CP01.03 direkodkan dalam SHMO-LOG-009 hingga SHMO-LOG-011. Penasihat projek dalam ChatGPT telah menyemak tangkapan skrin sejarah. Codex tidak menyemaknya secara bebas.
 
 ## CP00 — Perancangan
 - [x] Tetapkan objektif projek
@@ -75,12 +87,14 @@ Lihat docs/checkpoints/CP01.06/REGISTER.md. Subtugasan ini tidak menambah baseli
 | CP01.06.12 | Audit penutupan · BT-15 dan 26/26 kriteria | PASSED |
 
 ## CP02 — Stadium dan trek
-- [ ] Bina persekitaran stadium 3D
-- [ ] Bina trek lurus 100 meter
-- [ ] Bina lapan lorong mengikut ukuran
-- [ ] Bina garisan mula dan penamat
-- [ ] Bina blok permulaan
-- [ ] Uji ukuran dan koordinat trek
+LOG-037 dan LOG-038 merekodkan kelulusan TASK-012 serta hasil TASK-013. Pemilik menerima TASK-013, menutup CP02.05 dan membenarkan audit CP02.06. LOG-039 dan LOG-040 merekodkan penerimaan TASK-013 dan keputusan TASK-014. Pemilik menerima CP02.06 dan menutup CP02. ISSUE-001 hingga ISSUE-010 RESOLVED. WATCH-001 MONITORING.
+
+- [x] Bina persekitaran stadium 3D
+- [x] Bina trek lurus 100 meter
+- [x] Bina lapan lorong mengikut ukuran
+- [x] Bina garisan mula dan penamat
+- [x] Bina blok permulaan
+- [x] Uji ukuran dan koordinat trek
 
 ## CP03 — Atlet dan Race Engine
 - [ ] Bina lapan model atlet asas

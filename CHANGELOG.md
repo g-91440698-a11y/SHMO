@@ -1,5 +1,140 @@
 # SHMO — Changelog
 
+## 2027-01-02 — Blueprint V1.26 / SHMO-TASK-015
+
+CP02.01–CP02.06 COMPLETED. Project Owner menerima TASK-014 dan menutup CP02. Environment Prototype V0.2 — Approved Technical Baseline. TASK-015 ialah tugas tambahan untuk menyimpan garis dasar tanpa mengubah jumlah 74 tugas. CP03 NOT STARTED.
+
+LOG-039 dan LOG-040 diselaraskan. ISSUE-001 hingga ISSUE-010 RESOLVED. WATCH-001 MONITORING. Kemajuan teknikal dan rasmi 17/74 (23.0%). Simulator V0.0, matriks V1.2, T01–T15 NOT RUN. Tiada perubahan kod aplikasi atau kebergantungan dalam TASK-015.
+
+## 2027-01-02 — Blueprint V1.25 / SHMO-TASK-014
+
+CP02.01–CP02.05 COMPLETED. SHMO-TASK-014 PASSED. CP02.06 PASSED — Pending Project Owner Acceptance. CP02 menunggu penerimaan rasmi. V0.2 In Development — Technical Verification Passed. GitHub kekal V0.1 dengan Blueprint V1.19. Tiada staging, commit atau push.
+
+[Laporan dimensi V1.0](docs/SHMO_DIMENSIONAL_VERIFICATION_REPORT.md) · [Daftar CP02.06](docs/checkpoints/CP02.06/REGISTER.md). Lapan ukuran 100 m tepat, 16 sentuhan pad, 220/220 ujian, 24/24 semakan pelayar, 22/22 subtugasan dan 96/96 kriteria lulus. WATCH-001 MONITORING.
+
+LOG-037 dan LOG-038 diselaraskan. Pemilik menerima TASK-013 serta 17 keputusan prototaip. ISSUE-008 dan ISSUE-009 RESOLVED. Pembetulan jangkaan kelegaan pivot dalam ujian baharu sahaja. Teknikal 17/74, diluluskan 16/74, simulator V0.0, T01–T15 NOT RUN. CP03 NOT STARTED.
+
+## 2027-01-02 — Blueprint V1.24 / SHMO-TASK-013
+CP02.01–CP02.04 COMPLETED. SHMO-TASK-013 PASSED. CP02.05 PASSED, menunggu penerimaan Project Owner. CP02.06 NOT STARTED. V0.2 dalam pembangunan tempatan. GitHub kekal V0.1 dengan Blueprint V1.19. Tiada staging, commit atau push.
+
+Lapan set blok dan 16 titik sentuhan geometri siap. Lulus 154/154 ujian automatik, 22/22 ujian pelayar, 20/20 subtugasan dan 84/84 kriteria teknikal. WATCH-001 MONITORING. Lihat [daftar CP02.05](docs/checkpoints/CP02.05/REGISTER.md).
+
+Teknikal 16/74 (21.6%), CP02 5/6, diluluskan 15/74 (20.3%), CP02 4/6. T01–T15 NOT RUN. Binaan 130 ms, JavaScript 558,192 bait, gzip 140.21 kB, amaran 500 kB kekal.
+
+### CP02.05 — Blok permulaan
+[Peraturan WA 2026](https://worldathletics.org/download/download?filename=e7faf2e8-0385-4686-bbd0-acdb5d958e8f.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2026+Edition) TR15.1–15.4 ms102–103, TR16.3 ms105 dan TR16.6. Blok wajib dalam 100 m. Dua plat condong pada rangka tegar, permukaan sesuai untuk kasut berpaku, pelarasan membujur yang dikunci dan penetapan pada trek tanpa gerakan. Tiada bahagian boleh meliputi garisan mula. Pengecualian terhad bagi belakang rangka ke arah luar tanpa menghalang atlet lain tidak digunakan. Kedua-dua kaki menyentuh plat semasa posisi mula dan Set. Pada kedudukan awal kedua-dua tangan dan sekurang-kurangnya satu lutut menyentuh tanah. Kedua-dua tangan kekal di tanah ketika Set.
+
+TR15.3 memerlukan SIS diperakui bagi World Rankings Competition 1(a–c), 2(a–b) dan prestasi dikemukakan untuk pengesahan rekod dunia di bawah CR32. Disyorkan bagi pertandingan lain. TR15.4 mengawal penggunaan blok penganjur. [Panduan mula Disember 2022](https://worldathletics.org/download/download?filename=c026ec66-6739-4792-b977-d63362fff3fc.pdf&urlslug=Starting+Guidelines) dan matriks WA04–06 menyokong semakan persediaan. Manual 2019 Bab 3 membincangkan permukaan kawasan penetapan. Pindaan Disember 2026 tidak mengubah geometri blok. Tiada SIS, sensor, daya, isyarat mula, atlet, pengesanan atau pensijilan WA.
+
+[Spesifikasi peralatan PBS-03 §II](https://www.sportartikel-schneider.de/mediafiles/Sonstiges/Polanik_PDF/16-05-30-PBS-03-technical-specification.pdf) memberi perbandingan skala sahaja. Pilihan sementara SHMO ialah rel 900 × 70 × 49 mm, dua plat 180 × 140 × 20 mm, depan kiri 45° pada X −0.48 m, belakang kanan 60° pada X −0.78 m, ofset sisi ±0.113 m dan jarak mula 0.20 m. Titik penetapan, mekanisme kunci dan pad beralur ialah perwakilan visual. Pelarasan melalui definisi untuk kerja akan datang, tanpa kawalan pengguna. Satu geometri berinstans dan satu bahan. Konfigurasi ini belum disahkan secara biomekanik.
+
+Pemeriksaan awal mengesan baki Y −5.22 × 10⁻¹¹ m, dijajarkan kepada sifar pada tapak. SB13 gagal dahulu (45/46) akibat perbandingan sudut darjah dengan ambang angka yang tidak sesuai. Ujian semula memeriksa sudut nominal tepat dan normal Float32 dalam had 10⁻⁶ rad. 46/46 dan 154/154 lulus. Tiada perubahan ujian lama.
+
+### SHMO-LOG-035 — 2 Januari 2027
+Project Owner menerima TASK-011, menutup CP02.03 dan membenarkan CP02.04 serta TASK-012. Pemilik menerima orientasi TR16.1 dan TR17.2.2 dan batasan sejarah capaian pindaan Disember 2026. Modul markings.js dan rujukan X=0 serta X=100 tertakluk kepada semakan WA diluluskan. ISSUE-001 hingga ISSUE-007 kekal RESOLVED, WATCH-001 MONITORING. Kemajuan diluluskan 14/74. Tiada kebenaran staging, commit, push atau CP02.05 ketika itu.
+
+### SHMO-LOG-036 — 2 Januari 2027
+Menurut SHMO-TASK-012-REPORT, TASK-012 PASSED, CP02.04 PASSED menunggu penerimaan pemilik ketika itu. Penasihat menyemak laporan bertulis sahaja tanpa menjalankan aplikasi, memeriksa tangkapan skrin asal atau JSON mentah atau mendapatkan sendiri pindaan WA. Kriteria 72/72, subtugasan 19/19, stadium 18/18, trek 20/20, lorong 32/32, cat 38/38, gabungan 108/108, pelayar 20/20, hash 139/139, tujuh saiz paparan dan tiga larian prestasi lulus.
+
+Purata 59.9982 FPS, P95 terburuk 17.6 ms, maksimum 17.8 ms, sifar ketidakpadanan. Sepuluh panggilan lukisan, 32,118 segi tiga, lima geometri dan tiga tekstur. Binaan dan pratonton lulus. JavaScript 553,228 bait, gzip 138.22 kB, jumlah 557,552 bait, 132 ms. Tambahan 26 PNG dan 7 JSON menjadikan 156 bukti peribadi diabaikan Git. Ukuran sebenar 100.000000 m dari sisi X=0 ke sisi X=100. Codex mendapatkan dan menyemak sendiri pindaan Disember 2026 tanpa menemui perubahan berkaitan geometri cat. Tiada kecacatan aplikasi baharu tertunggak, commit atau push baharu. Kemajuan teknikal 15/74, diluluskan 14/74, T01–T15 NOT RUN.
+
+### Keputusan pemilik semasa
+TASK-012 APPROVED, CP02.04 COMPLETED. Pemilik membenarkan CP02.05 IN PROGRESS, TASK-013, modul starting-blocks.js, V1.24 serta LOG-035 dan LOG-036. Diluluskan 15/74, CP02 4/6. Pemilik menerima semakan WA termasuk pindaan Disember 2026 dan mengekalkan ISSUE-001 hingga ISSUE-007 RESOLVED dan WATCH-001 MONITORING. Sebelas keputusan TASK-012 diterima bersama reka bentuk stensil putih prosedur.
+
+1. Jalur X −3 hingga 100.05.
+2. Sempadan dalam Z −0.05 hingga 0.
+3. Nombor sejurus sebelum tamat.
+4. Saiz nombor 1.00 × 0.60 m.
+5. Jarak nombor 0.50 m sebelum tamat.
+6. Tiada nombor kedua di mula.
+7. Tanda persilangan hitam 50 × 20 mm.
+8. Satu mesh cat berindeks.
+9. Polygon offset tanpa perubahan aras fizikal.
+10. Paparan Atas, Mula dan Tamat.
+11. Had perwakilan Float32 setempat dengan ujian tepat sisi ukuran.
+
+## 2027-01-02 — Blueprint V1.23 / SHMO-TASK-012
+CP02.01–CP02.03 COMPLETED. SHMO-TASK-012 PASSED. CP02.04 PASSED, menunggu penerimaan Project Owner. CP02.05 dan CP02.06 NOT STARTED. V0.2 dalam pembangunan tempatan. GitHub kekal V0.1 dengan Blueprint V1.19. Tiada staging, commit atau push.
+
+Garisan putih, lapan nombor dan metadata ukuran siap. Lulus 108/108 ujian automatik, 20/20 ujian pelayar, 19/19 subtugasan dan 72/72 kriteria teknikal. WATCH-001 MONITORING. Lihat [daftar CP02.04](docs/checkpoints/CP02.04/REGISTER.md).
+
+Teknikal 15/74 (20.3%), CP02 4/6, diluluskan 14/74 (18.9%), CP02 3/6. T01–T15 NOT RUN. Binaan 132 ms, JavaScript 553,228 bait, gzip 138.22 kB, amaran 500 kB kekal.
+
+### CP02.04 — Rujukan cat dan ukuran
+TR14.1–4, TR16.1, TR17.2, TR18.1–2, TR19.2, Manual §2.2.1.6 dan §2.2.2.1 serta pelan WA disemak. Pindaan Disember 2026 berjaya dicapai secara langsung kali ini tanpa perubahan kepada geometri berkaitan. Rujuk jadual sumber dalam [daftar CP02.04](docs/checkpoints/CP02.04/REGISTER.md). Tiada pensijilan WA.
+
+Jalur dalam putih Z −0.05…0 di atas tanah rata sedia ada. Lapan jalur kanan 0.05 m mengikut lanes.js, termasuk sempadan luar. Untuk trek lurus ini SHMO memilih X −3…100.05. Garisan melintang Z 0…9.76 pada X 0…0.05 dan 100…100.05. Sisi jauh mula 0 dan sisi dekat tamat 100 menghasilkan 100 m tepat, berasingan daripada pusat 0.025 dan 100.025. Satah X=100 hanya metadata. Tanda hitam persilangan kanan terhad pada 0.02 m pertama selepas sisi dekat. Nombor pilihan 1–8 putih berukuran 1 × 0.6 m sebelum tamat, menghadap pelari. Satu mesh berindeks pada Y=0 menggunakan polygon offset untuk kedalaman paparan sahaja.
+
+Bucu Float32 hujung jauh cat tamat menyimpang +0.000003051758 m, kurang daripada setengah ULP setempat. Had perisian 0.000001 m bagi definisi dan jarak dikekalkan. Dua gangguan fokus semasa larian kedua menyebabkan sampel dibuang dan pemanasan diulang. Ketiga-tiga sampel diterima lulus tanpa ketidakpadanan. Tiada isu aplikasi baharu.
+
+### SHMO-LOG-033 — 2 Januari 2027
+Project Owner menerima TASK-010, menutup CP02.02 dan meluluskan TASK-011, modul lanes.js serta lapan lorong nominal 1.22 m berasaskan WORLD_CONFIG. Semakan orientasi WA diwajibkan. ISSUE-001 hingga ISSUE-007 kekal RESOLVED, WATCH-001 MONITORING. Tiada staging, commit, push atau pembangunan CP02.04 dibenarkan ketika itu.
+
+### SHMO-LOG-034 — 2 Januari 2027
+Menurut SHMO-TASK-011-REPORT, TASK-011 PASSED. CP02.03 PASSED menunggu penerimaan pemilik pada masa itu. Penasihat menyemak laporan bertulis tanpa menjalankan aplikasi atau memeriksa tangkapan skrin asal dan JSON mentah secara bebas. Kriteria 61/61, subtugasan 17/17, ujian stadium 18/18, trek 20/20, lorong 32/32, gabungan 70/70, pelayar 16/16 dan perbandingan hash 106/106 lulus.
+
+WORLD_CONFIG dan CORRIDOR menentukan lapan lorong 1.22 m, jumlah 9.76 m. Lorong 1 terdekat dengan padang dan 8 terjauh. Larian +X, kiri −Z dan kanan +Z. Selang garisan kanan termasuk dalam lebar nominal. Tiada mesh cat kekal ketika itu. Purata asas 59.9983 FPS, P95 terburuk 17.7 ms, maksimum 17.8 ms, sifar ketidakpadanan, sembilan panggilan lukisan dan 31,952 segi tiga.
+
+Binaan dan pratonton produksi lulus. JavaScript 550,792 bait, gzip 137.38 kB, jumlah 554,517 bait, 122 ms. Tambahan 24 PNG dan 6 JSON menjadikan 123 bukti peribadi diabaikan Git. Perbezaan nama fail potret sejarah diselesaikan. Tiada kecacatan aplikasi baharu dilaporkan, tiada commit atau push baharu. Kemajuan teknikal 14/74, diluluskan 13/74, ujian simulator 0/15 NOT RUN.
+
+### Keputusan pemilik semasa
+TASK-011 APPROVED, CP02.03 COMPLETED. Pemilik membenarkan CP02.04 IN PROGRESS, Blueprint V1.23, LOG-033 dan LOG-034, modul markings.js dan semakan sisi X=0 serta 100. Pemilik menerima orientasi TR16.1 dan TR17.2.2 serta batasan sejarah capaian pindaan. Kemajuan diluluskan 14/74, CP02 3/6. ISSUE-001 hingga ISSUE-007 RESOLVED, WATCH-001 MONITORING. Tiada kebenaran staging, commit, push atau CP02.05.
+
+## 2027-01-02 — Blueprint V1.22 / SHMO-TASK-011
+CP02.01 dan CP02.02 COMPLETED. SHMO-TASK-011 PASSED. CP02.03 PASSED, menunggu penerimaan Project Owner. CP02.04 NOT STARTED. V0.2 dalam pembangunan tempatan. GitHub kekal V0.1 dengan Blueprint V1.19. Tiada staging, commit atau push.
+
+Lapan lorong nominal 1.22 m ditakrifkan dalam ruang tanpa garisan rasmi. Lulus 70/70 ujian automatik, 16/16 ujian pelayar, 17/17 subtugasan dan 61/61 kriteria teknikal. WATCH-001 MONITORING. Lihat [daftar CP02.03](docs/checkpoints/CP02.03/REGISTER.md).
+
+Kemajuan teknikal CP02 3/6 (50%), projek 14/74 (18.9%), diluluskan 13/74 (17.6%), T01–T15 NOT RUN. Binaan 122 ms, JavaScript 550,792 bait (+593), gzip 137.38 kB, amaran 500 kB kekal. Pemeriksa pembangunan menggunakan satu sorotan sementara.
+
+### SHMO-LOG-031 — Kelulusan terdahulu
+Project Owner menerima SHMO-TASK-009, mengesahkan CP02.01 COMPLETED dan meluluskan Blueprint V1.21 serta penyelarasan LOG-029 dan LOG-030. ISSUE-001 hingga ISSUE-007 RESOLVED, WATCH-001 MONITORING. Permukaan terakota, modul trek dan ukuran daripada WORLD_CONFIG diluluskan untuk CP02.02 sahaja. Tiada kebenaran commit, push atau CP02.03 pada ketika itu. CP00 5/5, CP01 6/6, CP02 1/6, keseluruhan 12/74 (16.2%), ujian simulator 0/15 NOT RUN.
+
+### SHMO-LOG-032 — Audit laporan CP02.02
+Penasihat projek menyemak teks SHMO-TASK-010-REPORT tanpa menjalankan ujian atau memeriksa tangkapan skrin tempatan secara bebas. Semua angka sejarah berikut berasal daripada laporan Codex tersebut. TASK-010 PASSED, CP02.02 PASSED menunggu penerimaan pemilik. Kriteria 48/48, subtugasan 15/15, ujian ruang 18/18, trek 20/20, gabungan 38/38, pelayar 14/14, prestasi 3/3 dan perbandingan hash 72/72 lulus. Binaan, pratonton dan audit privasi lulus tanpa isu aplikasi baharu.
+
+Trek X −3 hingga 117 m, Z 0 hingga 9.760000228882 m, Y=0, variasi menegak 0 m, tiada halangan kekal. Panjang 120 m (3 + 100 + 17), lebar nominal 9.76 m, luas 1,171.200027466 m². Toleransi perisian 0.000001 m dan 0.00012 m². Toleransi fizikal lebar lorong ±0.01 m. Modul track.js menggunakan empat bucu dan dua segi tiga berindeks. Bukaan tanah mengelakkan pertindihan. Terakota #B65D47, kekasaran 0.94, kemetalan 0. Seni bina stadium dikekalkan tanpa lorong individu atau garisan rasmi ketika itu.
+
+Purata 59.9985 FPS, P95 terburuk 18.1 ms, maksimum 18.8 ms, 5,400 sela, sifar ketidakpadanan dan sifar sela melebihi 50 ms. Sembilan panggilan lukisan, 31,952 segi tiga, empat geometri dan tiga tekstur. JavaScript 550,199 bait (gzip 137.15 kB), jumlah 553,362 bait, 124 ms. Amaran 500 kB dikekalkan, WATCH-001 MONITORING.
+
+64 bukti lama + 24 PNG + 5 JSON = 93 fail peribadi diabaikan Git. Penasihat mencatat perbezaan nama fail potret mudah alih. Semakan tempatan TASK-011 mendapati kedua-dua fail wujud. 07-mobile-portrait.png menunjukkan stadium dan 07-mobile-portrait-track.png menunjukkan trek. Tiada penamaan semula. Tiada penerbitan. Tiga commit, 17 fail dijejak, lapan berubah, lapan baharu layak, sifar staging, commit baharu atau push. HEAD, origin/main dan main GitHub sepadan. CP02 2/6 (33.3%), keseluruhan 13/74 (17.6%), ujian simulator 0/15 NOT RUN, CP02.03 NOT STARTED ketika itu.
+
+### Keputusan semasa pemilik
+Project Owner menerima TASK-010 dan mengesahkan CP02.02 COMPLETED. V1.22, penyelarasan LOG-031 dan LOG-032 serta lanes.js untuk lapan lorong nominal 1.22 m berdasarkan WORLD_CONFIG diluluskan dengan syarat orientasi dan sempadan WA disemak dahulu. ISSUE-001 hingga ISSUE-007 kekal RESOLVED, WATCH-001 MONITORING. Hanya CP02.03 dibenarkan. Commit, push dan CP02.04 memerlukan kelulusan lanjut.
+
+## 2027-01-02 — Blueprint V1.21 / SHMO-TASK-010
+CP02.01 COMPLETED. SHMO-TASK-010 PASSED. CP02.02 PASSED, menunggu penerimaan Project Owner. CP02.03 NOT STARTED. V0.2 dalam pembangunan tempatan. GitHub kekal V0.1 dengan Blueprint V1.19. Tiada staging, commit atau push.
+
+Trek terakota 120 × 9.76 m merangkumi 3 m sebelum mula, 100 m larian dan 17 m selepas penamat. Lulus 38/38 ujian automatik, 14/14 ujian pelayar, 15/15 subtugasan dan 48/48 kriteria teknikal. WATCH-001 MONITORING. Lihat [daftar CP02.02](docs/checkpoints/CP02.02/REGISTER.md).
+
+Modul track.js menggunakan CORRIDOR daripada WORLD_CONFIG. Dua segi tiga berkongsi bucu dengan bukaan tanah pada Y=0. Empat trapezium menggantikan muka atas penuh supaya tiada pertindihan. Permukaan sementara dibuang. Warna #B65D47 ialah pilihan projek, bukan syarat WA. Kamera Tribun turut merangkumi trek. G02 dan G03 kini merujuk trek sebenar dengan pemeriksaan aras, sempadan dan halangan dikekalkan.
+
+CP02 2/6 (33.3%), projek 13/74 (17.6%), T01–T15 NOT RUN. Binaan akhir 124 ms, JavaScript 550,199 bait, gzip 137.15 kB.
+
+### SHMO-LOG-029 — Autorisasi sejarah
+Project Owner menerima SHMO-TASK-008, mengesahkan pemeliharaan V0.1 dan meluluskan V1.20 serta penyelarasan LOG-027 dan LOG-028. ISSUE-001 hingga ISSUE-006 kekal RESOLVED dan WATCH-001 MONITORING. Pemilik membenarkan permulaan CP02, XYZ, skala satu unit semeter, seni bina modular dan TASK-009 untuk CP02.01 sahaja. Tiada kebenaran commit, push atau pembangunan CP02.02 ketika itu. CP00 5/5, CP01 6/6, CP02 0/6, keseluruhan 11/74 (14.9%), ujian simulator 0/15 NOT RUN.
+
+### SHMO-LOG-030 — Semakan penasihat
+Penasihat menyemak teks SHMO-TASK-009-REPORT sahaja tanpa menjalankan semula ujian. Menurut laporan Codex tersebut, TASK-009 PASSED dan CP02.01 PASSED menunggu penerimaan pemilik. Kriteria 36/36, subtugasan 14/14, ujian ruang 18/18 dan pelayar 14/14 lulus. Blueprint tempatan V1.20, GitHub V1.19, matriks V1.2, prototaip V0.2 dalam pembangunan. Koridor 120 × 9.76 m tanpa halangan kekal, tapak 160 × 112 m, padang 128 × 52 m, tribun 122 m dan 2,464 tempat duduk. G01 gagal pada awalnya akibat jangkaan Float32. Pengiraan jangkaan dibetulkan tanpa mengubah geometri stadium (ISSUE-007).
+
+Purata 59.998 FPS, P95 terburuk 17.7 ms, maksimum 21.0 ms, 9 panggilan lukisan dan 31,946 segi tiga setiap bingkai. Binaan dan pratonton produksi lulus. JavaScript 549.61 kB, gzip 136.90 kB, WATCH-001 MONITORING. Bukti peribadi 64 fail, lapan fail dijejak berubah, lima fail baharu layak, indeks kosong, tiga commit sedia ada, tiada commit atau push baharu. CP02 1/6 (16.7%), keseluruhan 12/74 (16.2%), ujian simulator 0/15 NOT RUN, CP02.02 NOT STARTED ketika itu.
+
+### Keputusan pemilik semasa — CP02.02
+Project Owner menerima SHMO-TASK-009 dan mengesahkan CP02.01 COMPLETED. Pemilik meluluskan V1.21, penyelarasan LOG-029 dan LOG-030, ISSUE-007 RESOLVED, WATCH-001 MONITORING, permukaan terakota dan modul trek berasaskan WORLD_CONFIG untuk CP02.02 sahaja. Commit, push dan pembangunan CP02.03 memerlukan kelulusan baharu.
+
+- **ISSUE-007 — RESOLVED**. G01 TASK-009 menjangka tinggi menara 23.399999618530273 m tetapi mengukur 23.399999976158142 m. Reka bentuk 23.4 m. Pengiraan jangkaan dibetulkan mengikut perwakilan komponen Float32. Geometri stadium tidak berubah dan 18/18 ujian ruang lulus.
+
+## 2027-01-01 — Blueprint V1.20 / SHMO-TASK-009
+CP02.01 PASSED, menunggu penerimaan Project Owner. CP02.02 NOT STARTED. V0.2 dalam pembangunan tempatan. V0.1 kekal di GitHub (15/15 ujian pelayar sejarah lulus). Tiada staging, commit atau push untuk SHMO-TASK-009.
+
+SHMO-TASK-009 · 18/18 ujian automatik (SP01–15, G01–03) dan 14/14 ujian pelayar stadium lulus. Binaan 129 ms, JavaScript 549,613 bait (+2,955), gzip 136.90 kB. WATCH-001 MONITORING, satu amaran melebihi 500 kB. Lihat [daftar CP02.01](docs/checkpoints/CP02.01/REGISTER.md). Bukti mentah kekal tempatan.
+
+### SHMO-LOG-028
+Penasihat menyemak teks SHMO-TASK-008-REPORT tanpa pemeriksaan bebas komputer atau fail GitHub. Laporan mencatat 29/29 kriteria dan 12/12 subtugasan lulus. Project Owner menerima laporan, meluluskan SHMO-TASK-008 COMPLETED dan mengesahkan pemeliharaan V0.1.
+
+### SHMO-LOG-027
+Project Owner menerima SHMO-TASK-007-REPORT dan meluluskan SHMO-TASK-007, CP01.06 serta CP01 COMPLETED. Blueprint V1.19, LOG-025–026, SHMO-TASK-008, pemeliharaan V0.1, commit ketiga dan push dibenarkan. ISSUE-005 dan ISSUE-006 RESOLVED, WATCH-001 MONITORING.
+
 ## 2027-01-01 — Blueprint V1.19 / SHMO-TASK-008
 Semasa penyediaan SHMO-TASK-008, penyegerakan commit ketiga masih menunggu pengesahan. Hanya enam dokumen induk, sepuluh fail aplikasi dan [daftar ujian pelayar](docs/checkpoints/CP01.06/REGISTER.md) diluluskan untuk penerbitan. Semua 34 tangkapan skrin dan 10 fail JSON mentah kekal tempatan. Keputusan penyegerakan direkodkan dalam SHMO-TASK-008-REPORT.
 

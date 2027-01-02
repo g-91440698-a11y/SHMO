@@ -1,26 +1,34 @@
 <!doctype html>
 <html lang="ms">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>SHMO — Simulator Hakim Masa Olahraga</title>
-    <link rel="icon" href="data:,">
-    <link rel="stylesheet" href="./src/styles.css">
-  </head>
-  <body>
-    <main>
-      <header>
-        <h1><strong>SHMO</strong> — Simulator Hakim Masa Olahraga</h1>
-        <span lang="en">Environment Prototype V0.1</span>
-      </header>
-      <figure>
-        <canvas aria-label="Kubus jingga di atas grid tiga dimensi"></canvas>
-        <figcaption>01 / Ruang 3D</figcaption>
-        <p role="alert" hidden>Grafik 3D tidak tersedia. Semak sokongan WebGL 2 dan pecutan grafik pelayar, kemudian muat semula halaman.</p>
-        <noscript>Aktifkan JavaScript untuk memaparkan ruang 3D.</noscript>
-      </figure>
-      <footer>Pembangunan stadium dan simulasi perlumbaan belum bermula.</footer>
-    </main>
-    <script type="module" src="./src/main.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SHMO — Stadium Environment V0.2 (In Development)</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1><strong>SHMO</strong> — Stadium Environment V0.2 <small>(In Development)</small></h1>
+      <nav aria-label="Sudut pemeriksaan">
+        <button data-view="site" aria-pressed="true">Stadium</button>
+        <button data-view="stand" aria-pressed="false">Tribun</button>
+        <button data-view="track" aria-pressed="false">Trek</button>
+        <button data-view="top" aria-pressed="false">Atas</button>
+        <button data-view="start" aria-pressed="false">Mula</button>
+        <button data-view="finish" aria-pressed="false">Tamat</button>
+        <button data-view="block" aria-pressed="false">Blok</button>
+      </nav>
+    </header>
+    <figure>
+      <canvas aria-label="Model stadium luar dengan tribun, padang dan trek lurus terakota"></canvas>
+      <figcaption>CP02.05 &nbsp; / &nbsp; Trek lurus</figcaption>
+      <p role="alert" hidden>Grafik 3D tidak tersedia. Semak sokongan WebGL 2 dan pecutan grafik pelayar, kemudian muat semula halaman.</p>
+      <noscript>Aktifkan JavaScript untuk memaparkan stadium.</noscript>
+    </figure>
+    <footer><b>Trek lurus 100 m</b> <output id="dimensions"></output> · Garisan dan nombor lorong · Blok permulaan.<span>1 unit = 1 m</span></footer>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
 </html>
