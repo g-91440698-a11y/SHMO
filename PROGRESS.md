@@ -1,13 +1,13 @@
 # SHMO — Progress tracker
-SHMO-LOG-040 | 2027-01-02 | Blueprint V1.26 | Matriks V1.2 | Simulator V0.0 | Garis dasar persekitaran V0.2
+SHMO-LOG-058 | 2027-01-02 | Blueprint V1.33 | Matriks V1.2 | Simulator V0.0 | Garis dasar teknikal V0.3
 
-CP00 COMPLETED (5/5) · CP01 COMPLETED (6/6) · CP02 COMPLETED (6/6) · CP03–CP10 NOT STARTED
+CP00 COMPLETED (5/5) · CP01 COMPLETED (6/6) · CP02 COMPLETED (6/6) · CP03 COMPLETED (6/6) · CP04–CP10 NOT STARTED
 
-Teknikal 17/74 (23.0%) · Diluluskan 17/74 (23.0%) · Ujian simulator 0/15 (NOT RUN)
+Teknikal 23/74 (31.1%) · Diluluskan 23/74 (31.1%) · Ujian simulator 0/15 (NOT RUN)
 
 CP01.04 COMPLETED (8/8). CP01.05 COMPLETED (10/10). CP01.06 COMPLETED (12/12). Prototaip persekitaran V0.1 disahkan dalam Chrome pada macOS. Simulator kekal V0.0.
 
-CP02.01–CP02.06 COMPLETED. Project Owner menerima TASK-014 dan menutup CP02. Environment Prototype V0.2 — Approved Technical Baseline. TASK-015 ialah tugas tambahan untuk menyimpan garis dasar tanpa mengubah jumlah 74 tugas. CP03 NOT STARTED.
+CP02.01–CP02.06 COMPLETED. Pemilik menerima TASK-015 dan TASK-015-RESUME. V0.2 disimpan di GitHub dengan Blueprint V1.26. CP03.01 COMPLETED. Pemilik menerima TASK-016, semua 18 keputusan sementara dan batas audit. CP03.02 COMPLETED. Pemilik menerima TASK-017, sepuluh keputusan sementara dan batas audit. CP03.03 COMPLETED. Pemilik menerima sepuluh keputusan sementara TASK-018 dan batas audit. CP03.04 COMPLETED di bawah kelulusan SHMO-LOG-055. Pemilik menerima 12 keputusan TASK-019, dapatan, pembetulan atribusi dan batas audit. CP03.05 COMPLETED atas kelulusan SHMO-LOG-057. Pemilik menerima 18 keputusan TASK-020, termasuk batas D13–D16 dan pembetulan kamera individu. ISSUE-001–014 RESOLVED. WATCH-001 dan WATCH-002 MONITORING. [CP03.06](docs/checkpoints/CP03.06/REGISTER.md) COMPLETED (SHMO-LOG-059). [Laporan integrasi V1.0](docs/SHMO_INTEGRATED_RACE_ENGINE_VERIFICATION_REPORT.md). Manifest SHA-256 asal wajib disimpan dan disahkan sebelum pembangunan, diikuti perbandingan akhir.
 
 TASK-014 · [Laporan dimensi V1.0](docs/SHMO_DIMENSIONAL_VERIFICATION_REPORT.md) · [Daftar CP02.06](docs/checkpoints/CP02.06/REGISTER.md). Lapan ukuran 100 m tepat, 16 sentuhan pad, 220/220 ujian, 24/24 semakan pelayar, 22/22 subtugasan dan 96/96 kriteria lulus. WATCH-001 MONITORING.
 
@@ -97,12 +97,15 @@ LOG-037 dan LOG-038 merekodkan kelulusan TASK-012 serta hasil TASK-013. Pemilik 
 - [x] Uji ukuran dan koordinat trek
 
 ## CP03 — Atlet dan Race Engine
-- [ ] Bina lapan model atlet asas
-- [ ] Tetapkan identiti dan warna atlet
-- [ ] Bina enjin masa perlumbaan
-- [ ] Bina masa reaksi peserta
-- [ ] Bina profil pecutan dan kelajuan
-- [ ] Uji pergerakan 0–100 meter
+
+TASK-016 hingga TASK-021 mengikut pelan Blueprint. CP03.02 diterima. CP03.03 diterima. CP03.04 diterima. CP03.05 diterima. CP03.06 diterima. 24 subtugasan TASK-017 tidak menambah jumlah 74 tugas.
+
+- [x] Bina lapan model atlet asas (CP03.01 COMPLETED)
+- [x] Tetapkan identiti dan warna atlet
+- [x] Bina enjin masa perlumbaan
+- [x] Bina masa reaksi peserta
+- [x] Bina profil pecutan dan kelajuan
+- [x] Uji pergerakan 0–100 meter (CP03.06 COMPLETED)
 
 ## CP04 — Starting Signal
 - [ ] Bina model pelepas
@@ -139,6 +142,25 @@ LOG-037 dan LOG-038 merekodkan kelulusan TASK-012 serta hasil TASK-013. Pemilik 
 - [ ] Bina animasi pelepasan dan pecutan
 - [ ] Bina animasi penamat
 - [ ] Uji keselarasan animasi dengan masa
+
+### CP07 — Athlete Realism (NOT STARTED)
+
+Kriteria tambahan untuk tujuh tugas asal. Semua belum dilaksanakan atau dinilai. Jumlah kekal 74 tugas.
+
+| ID | Acceptance requirement |
+|---|---|
+| AR01 | Feet must not exhibit visually apparent unintended sliding across the track. |
+| AR02 | Arm and leg movements must alternate naturally during sprinting. |
+| AR03 | Step length and step frequency must correspond plausibly to authoritative athlete velocity. |
+| AR04 | Foot-ground contact must be visually convincing. |
+| AR05 | Flight phases must resemble actual sprint locomotion. |
+| AR06 | Transitions between running phases must be smooth. |
+| AR07 | Joint movement must not appear unnaturally robotic. |
+| AR08 | Athletes must exhibit plausible individual running-style variation. |
+| AR09 | Animated torso geometry must remain synchronized with finish-detection geometry. |
+| AR10 | Athletes must decelerate naturally after finishing. |
+| AR11 | Animation must not compromise authoritative Race Engine accuracy. |
+| AR12 | Project Owner visual acceptance is mandatory before formal CP07 closure. |
 
 ## CP08 — Antara muka
 - [ ] Bina menu utama

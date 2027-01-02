@@ -49,3 +49,28 @@ span { margin-left: auto }
 .block-panel output { width: 100%; padding: 12px; white-space: pre-line; background: #e2f3f4; border-left: 5px solid #008698; border-radius: 6px; font-variant-numeric: tabular-nums }
 @media(min-width:1100px) { .block-panel output { columns: 2 } }
 @media(max-width:600px) { nav button:last-child { grid-column: 1 / -1 } }
+
+.athlete-panel { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; padding: 12px; margin-bottom: 12px; border-radius: 12px; background: #e2f3f4; font-size: 14px }
+.athlete-panel select, .athlete-panel button { background: white; color: inherit; padding: 7px; border: 1px solid #9cb4bc; border-radius: 8px }
+.athlete-panel button:first-of-type { background: #146677; color: white }
+.athlete-panel output { width: 100%; font-variant-numeric: tabular-nums }
+@media(max-width:600px) { nav button:last-child { grid-column: auto } nav { grid-template-columns: repeat(2,1fr) } }
+.race-panel { background: #fff0dc }
+.race-panel button:first-of-type { background: #17354a }
+@media(max-width:600px) { nav button:last-child { grid-column: 1 / -1 } }
+
+.race-tools { margin-bottom: 12px; font-size: 13px; font-variant-numeric: tabular-nums }
+.race-tools nav { padding: 6px 12px; gap: 6px }
+.race-tools output { margin-left: auto; overflow-wrap: anywhere }
+.race-tools button:disabled { opacity: .45; cursor: default }
+.race-tools button:enabled { background: #17354a; color: white }
+.race-tools summary { cursor: pointer; padding-top: 6px }
+.race-tools pre { overflow: auto }
+
+.race-tools form { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 8px }
+.race-tools input { width: 9rem; padding: 7px; border: 1px solid #8099a6; border-radius: 6px }
+.race-tools pre { padding: 12px; background: #e4ecee; border-radius: 8px }
+
+.drive { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px }
+.drive samp { flex: 1 1 320px; font-size: 12px; line-height: 1.6; color: #164553 }
+.drive select { padding: 8px; border: 1px solid #8099a6; border-radius: 8px }

@@ -1,17 +1,29 @@
 # SHMO — Simulator Hakim Masa Olahraga
 Projek latihan 100m, 8 lorong, jam randik fizikal. Prototaip tempatan menunjukkan stadium dengan trek lurus tanpa perlumbaan.
 
-SHMO-100M | 2027-01-02 | SHMO-LOG-040
+SHMO-100M | 2027-01-02 | SHMO-LOG-058
 
-Blueprint V1.26 | Matriks V1.2 | Simulator V0.0 | Garis dasar persekitaran V0.2
+Blueprint V1.33 | Matriks V1.2 | Simulator V0.0 | Garis dasar teknikal V0.3
 
-CP00 COMPLETED (5/5) · CP01 COMPLETED (6/6) · CP02 COMPLETED (6/6) · CP03–CP10 NOT STARTED
+CP00 COMPLETED (5/5) · CP01 COMPLETED (6/6) · CP02 COMPLETED (6/6) · CP03 COMPLETED (6/6) · CP04–CP10 NOT STARTED
 
-Teknikal 17/74 (23.0%) · Diluluskan 17/74 (23.0%) · Ujian simulator 0/15 (NOT RUN)
+Teknikal 23/74 (31.1%) · Diluluskan 23/74 (31.1%) · Ujian simulator 0/15 (NOT RUN)
 
 CP01.04 COMPLETED (8/8). CP01.05 COMPLETED (10/10). CP01.06 COMPLETED (12/12). Prototaip persekitaran V0.1 disahkan dalam Chrome pada macOS. Simulator kekal V0.0.
 
-CP02.01–CP02.06 COMPLETED. Project Owner menerima TASK-014 dan menutup CP02. Environment Prototype V0.2 — Approved Technical Baseline. TASK-015 ialah tugas tambahan untuk menyimpan garis dasar tanpa mengubah jumlah 74 tugas. CP03 NOT STARTED.
+CP02.01–CP02.06 COMPLETED. Pemilik menerima TASK-015 dan TASK-015-RESUME. V0.2 disimpan di GitHub dengan Blueprint V1.26. CP03.01 COMPLETED. Pemilik menerima TASK-016, semua 18 keputusan sementara dan batas audit. CP03.02 COMPLETED. Pemilik menerima TASK-017, sepuluh keputusan sementara dan batas audit. CP03.03 COMPLETED. Pemilik menerima sepuluh keputusan sementara TASK-018 dan batas audit. CP03.04 COMPLETED di bawah kelulusan SHMO-LOG-055. Pemilik menerima 12 keputusan TASK-019, dapatan, pembetulan atribusi dan batas audit. CP03.05 COMPLETED atas kelulusan SHMO-LOG-057. Pemilik menerima 18 keputusan TASK-020, termasuk batas D13–D16 dan pembetulan kamera individu. ISSUE-001–014 RESOLVED. WATCH-001 dan WATCH-002 MONITORING. [CP03.06](docs/checkpoints/CP03.06/REGISTER.md) COMPLETED (SHMO-LOG-059). [Laporan integrasi V1.0](docs/SHMO_INTEGRATED_RACE_ENGINE_VERIFICATION_REPORT.md). Manifest SHA-256 asal wajib disimpan dan disahkan sebelum pembangunan, diikuti perbandingan akhir.
+
+## CP03.02 — Ke garisan
+
+Pilih **Ke garisan** untuk melihat A01–A08 di lorong masing-masing. **Mula** memberi pandangan tinggi. **Atlet** menukar formasi kepada pratonton neutral P1–P8 di luar trek. Tiada jam, peralihan Set atau pergerakan perlumbaan.
+
+Dalam pembangunan, buka `/?inspect` dan pilih ID serta lorong di panel **Ke garisan**. Periksa tangan, lutut kanan, plat depan dan belakang atau tandakan **Sendi & paksi**. Pilih **Neutral** untuk membaca bib di hadapan atau belakang dengan kasut di belakang rel. Pilih **Ke garisan** dalam panel untuk memulihkan posisi. Bacaan dalam mm hanya untuk pemeriksaan geometri statik.
+
+## CP03.01 — Pratonton atlet
+
+Pilih **Atlet** untuk melihat lapan model berdiri di luar trek. P1–P8 ialah pilihan paparan sementara tanpa identiti atau lorong. Untuk pemeriksaan tempatan, buka `/?inspect` pada pelayan pembangunan. Pilih model, pandangan, bahagian dan sendi. Warna kuning menunjukkan permukaan pilihan. Tandakan **Paksi & rangka** untuk melihat pivot serta paksi setempat. **Putar 35°** menguji sendi sekitar Z setempat. **Neutral** memulihkan pose. Pilih **Tutup** atau kamera biasa untuk keluar.
+
+Spesifikasi, API dan had penggunaan disenaraikan dalam [daftar model](docs/checkpoints/CP03.01/REGISTER.md).
 
 TASK-014 · [Laporan dimensi V1.0](docs/SHMO_DIMENSIONAL_VERIFICATION_REPORT.md) · [Daftar CP02.06](docs/checkpoints/CP02.06/REGISTER.md). Lapan ukuran 100 m tepat, 16 sentuhan pad, 220/220 ujian, 24/24 semakan pelayar, 22/22 subtugasan dan 96/96 kriteria lulus. WATCH-001 MONITORING.
 
@@ -60,3 +72,26 @@ src/environment/markings.js menyediakan markings dan createMarkingDefinitions() 
 Pilih Mula untuk melihat lapan set atau Blok untuk pandangan dekat lorong 4. Semasa pembangunan dengan ?inspect, pilih lorong pada panel Blok dan kemudian sudut. P ialah pusat sentuhan dalam meter dan n ialah normal unit dalam susunan XYZ. Tutup mengosongkan bacaan dan menetapkan semula paparan blok. Pilihan ini tidak mengubah kedudukan plat.
 
 Modul src/environment/starting-blocks.js menyediakan createStartingBlockSpecifications(), createStartingBlockDefinitions(), specs dan blocks yang dibekukan. getStartingBlockDefinition(id) dan getFootplateContactMetadata(id) menerima integer 1–8 dan memulangkan null bagi ID tidak sah. Asal ialah (X mula, aras trek, Z pusat lorong). Matriks Three.js tersusun mengikut lajur, +X setempat plat menuruni cerun, +Y normal dan +Z melintang. Koordinat sentuhan ialah ruang dunia. Gunakan createStartingBlocks(), validateStartingBlockPlacement(mesh) untuk ukuran bucu dan disposeStartingBlocks(mesh) untuk pelepasan. Reka bentuk sementara ini tidak mensimulasikan SIS atau atlet.
+
+## CP03.03 — Jam perlumbaan
+
+Jalankan `npm run dev` dan buka `/?inspect`. Gunakan Prepare → Start → Complete → Reset. Paparan milisaat hanya untuk diagnosis. Jam menggunakan beza cap masa monotonik, pada kelajuan 1×. Sesi yang terlindung semasa berjalan ditanda tidak sah sehingga Reset. Semua atlet kekal pegun. Tiada isyarat mula, penentuan penamat atau keputusan peserta.
+
+## CP03.04 — Reaksi statik
+
+Dalam mod pembangunan `/?inspect`, buka Reaksi. Semasa IDLE, masukkan seed integer 0–4294967295 dan pilih Gunakan. Prepare dan Start mengunci parameter. Reset mengekalkan seed untuk ulangan. Ambang ialah masa acara dalam saat, Sampel ialah bacaan pertama, Efektif ialah input masa untuk pembangunan akan datang. WAITING dan REACTED tidak menggerakkan atlet. Julat sementara 0.120–0.250 s bukan syarat WA.
+
+## CP03.05 — Gerakan ujian
+
+Jalankan `npm run dev` dengan `/?inspect`. Pilih A01–A08, Sisi atau Ikut atlet. Ulang menggunakan seed semasa. Δ100 ialah anggaran masa untuk sesaran 100 m dari akar X = −0.555 m. Had paparan X = 112 m membekukan paparan sahaja. Pose selepas pelepasan kekal tanpa kitaran langkah. Tiada pengesanan penamat atau keputusan rasmi.
+
+## SHMO Technical Baseline V0.3
+Stadium, Track, Athletes and Race Engine
+
+SHMO-LOG-059 mengesahkan penerimaan TASK-021 dan penutupan CP03.06 serta CP03. V0.3 ialah pencapaian pembangunan selepas V0.2. Simulator kekal V0.0 dan belum sedia untuk penerbitan.
+
+Stadium dan trek 100 m disahkan bersama lapan lorong, tanda trek dan lapan set blok. Lapan model bersendi mempunyai identiti, bib, lorong serta formasi statik dengan sentuhan mula yang disahkan. Jam perlumbaan menentukan gerakan bebas kadar bingkai. Benih menentukan reaksi dan parameter pecutan serta daya tahan kelajuan. Skop turut meliputi peralihan pelepasan sementara, kamera pemeriksaan pembangunan, pengesahan integrasi bebas, rekod integriti peribadi dan dokumentasi awam yang ditapis.
+
+ISSUE-001–014 RESOLVED. WATCH-001 dan WATCH-002 MONITORING. Kegagalan DNS sementara direkod di bawah ISSUE-003. Pembetulan alat ujian garisan mula dan semakan serialisasi TASK-021 diterima sebagai insiden ujian.
+
+Kaki masih menggelongsor dan atlet boleh terapung ketika pelepasan. Gaya larian belum lengkap. Biomekanik, taburan parameter atlet sebenar dan latensi visual belum disahkan. Pecutan mempunyai ketakselanjaran. Sampel perlanggaran terhad dan tiada bukti bebas perlanggaran secara berterusan. Isyarat mula rasmi, pengesanan torso rasmi, kamera hakim dan antara muka latihan belum dilaksanakan. Jam randik fizikal belum diuji, ujian peranti mudah alih fizikal belum lengkap dan semakan kebocoran memori jangka panjang terhad. Liputan pindaan peraturan terhad, tanpa pensijilan WA. Manifest SHA-256 tempatan tiada tandatangan luar.

@@ -35,3 +35,23 @@ coverage/
 # CP02.06 raw development evidence remains local.
 /docs/checkpoints/CP02.06/*
 !/docs/checkpoints/CP02.06/REGISTER.md
+
+# CP03.01 raw development evidence remains local.
+/docs/checkpoints/CP03.01/*
+!/docs/checkpoints/CP03.01/REGISTER.md
+
+# CP03.02 private measurements and browser captures
+/docs/checkpoints/CP03.02/*
+!/docs/checkpoints/CP03.02/REGISTER.md
+
+/docs/checkpoints/CP03.03/*
+!/docs/checkpoints/CP03.03/REGISTER.md
+
+/docs/checkpoints/CP03.04/*
+!/docs/checkpoints/CP03.04/REGISTER.md
+
+/docs/checkpoints/CP03.05/*
+!/docs/checkpoints/CP03.05/REGISTER.md
+
+/docs/checkpoints/CP03.06/*
+!/docs/checkpoints/CP03.06/REGISTER.md

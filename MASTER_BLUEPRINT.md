@@ -1,15 +1,15 @@
-# SHMO-100M — Master Blueprint V1.26
-Tarikh 2 Januari 2027 | Pemilik: Project Owner | SHMO-LOG-040
+# SHMO-100M — Master Blueprint V1.33
+Tarikh 2 Januari 2027 | Pemilik: Project Owner | SHMO-LOG-058
 
-Blueprint V1.26 | Matriks V1.2 | Simulator V0.0 | Garis dasar persekitaran V0.2
+Blueprint V1.33 | Matriks V1.2 | Simulator V0.0 | Garis dasar teknikal V0.3
 
-CP00 COMPLETED (5/5) · CP01 COMPLETED (6/6) · CP02 COMPLETED (6/6) · CP03–CP10 NOT STARTED
+CP00 COMPLETED (5/5) · CP01 COMPLETED (6/6) · CP02 COMPLETED (6/6) · CP03 COMPLETED (6/6) · CP04–CP10 NOT STARTED
 
-Teknikal 17/74 (23.0%) · Diluluskan 17/74 (23.0%) · Ujian simulator 0/15 (NOT RUN)
+Teknikal 23/74 (31.1%) · Diluluskan 23/74 (31.1%) · Ujian simulator 0/15 (NOT RUN)
 
 CP01.04 COMPLETED (8/8). CP01.05 COMPLETED (10/10). CP01.06 COMPLETED (12/12). Prototaip persekitaran V0.1 disahkan dalam Chrome pada macOS. Simulator kekal V0.0.
 
-CP02.01–CP02.06 COMPLETED. Project Owner menerima TASK-014 dan menutup CP02. Environment Prototype V0.2 — Approved Technical Baseline. TASK-015 ialah tugas tambahan untuk menyimpan garis dasar tanpa mengubah jumlah 74 tugas. CP03 NOT STARTED.
+CP02.01–CP02.06 COMPLETED. Pemilik menerima TASK-015 dan TASK-015-RESUME. V0.2 disimpan di GitHub dengan Blueprint V1.26. CP03.01 COMPLETED. Pemilik menerima TASK-016, semua 18 keputusan sementara dan batas audit. CP03.02 COMPLETED. Pemilik menerima TASK-017, sepuluh keputusan sementara dan batas audit. CP03.03 COMPLETED. Pemilik menerima sepuluh keputusan sementara TASK-018 dan batas audit. CP03.04 COMPLETED di bawah kelulusan SHMO-LOG-055. Pemilik menerima 12 keputusan TASK-019, dapatan, pembetulan atribusi dan batas audit. CP03.05 COMPLETED atas kelulusan SHMO-LOG-057. Pemilik menerima 18 keputusan TASK-020, termasuk batas D13–D16 dan pembetulan kamera individu. ISSUE-001–014 RESOLVED. WATCH-001 dan WATCH-002 MONITORING. [CP03.06](docs/checkpoints/CP03.06/REGISTER.md) COMPLETED (SHMO-LOG-059). [Laporan integrasi V1.0](docs/SHMO_INTEGRATED_RACE_ENGINE_VERIFICATION_REPORT.md). Manifest SHA-256 asal wajib disimpan dan disahkan sebelum pembangunan, diikuti perbandingan akhir.
 
 TASK-014 · [Laporan dimensi V1.0](docs/SHMO_DIMENSIONAL_VERIFICATION_REPORT.md) · [Daftar CP02.06](docs/checkpoints/CP02.06/REGISTER.md). Lapan ukuran 100 m tepat, 16 sentuhan pad, 220/220 ujian, 24/24 semakan pelayar, 22/22 subtugasan dan 96/96 kriteria lulus. WATCH-001 MONITORING.
 
@@ -113,6 +113,24 @@ SHMO-LOG-008 hingga SHMO-LOG-013 bertarikh 2027-01-01. Penasihat projek dalam Ch
 | SHMO-LOG-038 | V1.25 | 2027-01-02 · TASK-013 PASSED | SHMO-TASK-013-REPORT |
 | SHMO-LOG-039 | V1.26 | 2027-01-02 · TASK-013 APPROVED, CP02.05 COMPLETED | Project Owner |
 | SHMO-LOG-040 | V1.26 | 2027-01-02 · TASK-014 PASSED | SHMO-TASK-014-REPORT |
+| SHMO-LOG-041 | V1.27 | 2027-01-02 · Pemilik membenarkan TASK-015 dan penyimpanan V0.2 | Project Owner |
+| SHMO-LOG-042 | V1.27 | 2027-01-02 · TASK-015 BLOCKED | Baris kosong akhir tests/dimensional-verification.test.js, kriteria 32 gagal. 36/47 lulus, satu gagal, sepuluh tersekat. Tiada commit keempat atau push ketika itu. |
+| SHMO-LOG-043 | V1.27 | 2027-01-02 · TASK-015-RESUME dibenarkan | Buang tepat satu baris kosong akhir, satu pengecualian SHA-256 dan sambung TASK-015 secara terkawal. |
+| SHMO-LOG-044 | V1.27 | 2027-01-02 · TASK-015-RESUME PASSED | 15/15 asal, 14/14 sambungan, 47/47 kriteria, 220/220 ujian, 4/4 kawalan negatif. ISSUE-011 RESOLVED. Commit keempat 8771a87fb2f5cc650e9e77b2c0783ffcb3b13fc8 diselaraskan ke GitHub. V0.2 disimpan, 37 fail dijejak, 256 bukti peribadi, direktori kerja bersih. |
+| SHMO-LOG-045 | V1.28 | 2027-01-02 · Pemilik membenarkan TASK-016 dan pelan enam tugas CP03 | Project Owner |
+| SHMO-LOG-046 | V1.28 | 2027-01-02 · TASK-016 lulus teknikal | 88/88 kriteria, 20/20 subtugasan, 220/220 sejarah, 47/47 atlet, 267/267 gabungan, 24/24 pelayar, 285/285 SHA-256. Lapan atlet, 16 mesh dan 17 nod setiap model, 14 geometri bersama, satu bahan. Purata 59.9757 FPS, P95 terburuk 17.6 ms. 301 bukti peribadi. Tiada staging, commit atau push. |
+| SHMO-LOG-047 | V1.29 | CP03.01 diterima | TASK-017 dibenarkan |
+| SHMO-LOG-048 | V1.29 | Audit TASK-017 | 346/346 ujian. ISSUE-013 dibuka selepas gangguan, 108 nilai asal belum tersedia. |
+| SHMO-LOG-049 | V1.29 | Pemulihan dibenarkan | TASK-017-RESUME 40/40 kriteria, 15/15 subtugasan. 108/108 dipulihkan, 333/333 sepadan. |
+| SHMO-LOG-050 | V1.29 | CP03.02 lulus teknikal | TASK-017 108/108 kriteria, 24/24 subtugasan. Cadangan penutupan ISSUE-013 tanpa pengecualian. |
+| SHMO-LOG-051 | V1.30 | Pemilik menerima TASK-017 dan pemulihan, CP03.02 COMPLETED | ISSUE-013 RESOLVED tanpa pengecualian. TASK-018 dibenarkan. |
+| SHMO-LOG-052 | V1.30 | TASK-018 | TASK-018 lulus teknikal. 104/104 kriteria, 22/22 subtugasan, 346/346 sejarah + 77/77 baharu = 423/423 ujian, 9/9 kawalan negatif baharu, 24/24 pelayar, 42/42 jadual, 494/494 fail diakaunkan, sifar perubahan tanpa izin. |
+| SHMO-LOG-053 | V1.31 | CP03.03 COMPLETED | Pemilik menerima TASK-018 dan membenarkan TASK-019. |
+| SHMO-LOG-054 | V1.31 | Audit TASK-019 | TASK-019 lulus teknikal. 108/108 kriteria, 22/22 subtugasan, 423/423 sejarah + 70/70 baharu = 493/493, 14/14 kawalan negatif baharu, 24/24 pelayar, 5/5 seed, 24/24 sempadan, 104/104 perbandingan bingkai, 545/545 fail, sifar perubahan tanpa izin. |
+| SHMO-LOG-055 | V1.32 | CP03.04 COMPLETED | Pemilik menerima TASK-019 dan membenarkan TASK-020. |
+| SHMO-LOG-056 | V1.32 | Audit TASK-020 | TASK-020 lulus teknikal. 140/140 kriteria, 26/26 subtugasan, 493/493 sejarah + 81/81 baharu = 574/574 ujian, 25/25 kawalan negatif baharu (56/56 keseluruhan), 28/28 pelayar, 3/3 prestasi, 8,000/8,000 profil, 624/624 pemerhatian atlet-masa, 603/603 fail, sifar perubahan tanpa izin. |
+| SHMO-LOG-057 | V1.33 | CP03.05 COMPLETED | Pemilik menerima TASK-020 dan membenarkan TASK-021. |
+| SHMO-LOG-058 | V1.33 | Audit CP03.06 | TASK-021 lulus dengan 136/136 kriteria, 25/25 subtugasan, 663/663 ujian, 72/72 kawalan negatif, 30/30 semakan pelayar dan 700/700 fail asal. Audit meliputi 8,040 profil, 47,472 pemerhatian geometri dan 9,984 perbandingan bingkai pada purata sekitar 59.997 FPS. Tiada perubahan tanpa izin atau perubahan kod pengeluaran dalam TASK-021. |
 
 ### SHMO-LOG-014 — Keputusan pemilik
 Penasihat projek menyemak SHMO-TASK-001-REPORT sebelum Project Owner menerima laporan dan meluluskan SHMO-TASK-001 serta penutupan CP01.04.4. Project Owner membenarkan penggantian nama peribadi dengan “Project Owner” dan pelaksanaan CP01.04.5.
@@ -313,10 +331,27 @@ Project Owner menerima TASK-014, CP02.06, laporan dimensi V1.0 berdasarkan lapor
 
 Geometri digital lulus semakan WA dalam TASK-014. Peraturan wajib dibezakan daripada pilihan reka bentuk sementara SHMO. Pengesahan menyeluruh pindaan seterusnya tidak tersedia. Tiada pensijilan WA. Operasi peralatan fizikal dan biomekanik atlet belum disahkan. TASK-015 tidak mengulang audit peraturan.
 
+### Kelulusan selepas penyimpanan V0.2
+
+Pemilik menerima TASK-015 dan sambungannya, menutup penyimpanan V0.2 serta meluluskan pelan modular atlet dan enjin perlumbaan. Pelaksanaan terhad kepada CP03.01. Semua dimensi badan adalah sementara. Rujukan torso berasingan daripada pelvis dan anggota. CP05 perlu menilai semula anatomi yang layak mengikut peraturan WA sebelum sebarang pengesanan penamat.
+
+| Task | Checkpoint | Scope |
+|---|---|---|
+| TASK-016 | CP03.01 | Basic Athlete Models |
+| TASK-017 | CP03.02 | Athlete Identity and Lane Assignment |
+| TASK-018 | CP03.03 | Race Clock and Simulation Engine |
+| TASK-019 | CP03.04 | Athlete Reaction Model |
+| TASK-020 | CP03.05 | Sprint Acceleration and Velocity |
+| TASK-021 | CP03.06 | Integrated Race Engine Verification |
+
+### Kelulusan selepas CP03.01
+
+Pemilik menutup CP03.01 dan menerima 18 keputusan TASK-016. Pelan enam tugas dikekalkan. Kelulusan semasa meliputi identiti, lorong, bib dan posisi statik “On your marks” dengan kedua-dua tangan, lutut kanan dan kedua-dua kasut bersentuhan. Tiada peralihan Set, jam atau gerakan. GitHub kekal V1.26. Semakan TR16.1 merujuk garisan dan penomboran. Arahan terkandung dalam TR16.2.1, dan sentuhan dalam TR16.3. Matriks V1.2 kekal. Tiada pensijilan WA.
+
 ## Daftar isu
 - **ISSUE-001 — RESOLVED**. Dalam SHMO-TASK-002, ralat awal `.git: Operation not permitted` diatasi dengan kebenaran pelaksanaan lebih tinggi yang diluluskan. Git berjaya dimulakan.
 - **ISSUE-002 — RESOLVED**. Dalam SHMO-TASK-002, `user.name` belum ditetapkan dan `user.email` telah ditetapkan. Kesesuaian alamat asal untuk penerbitan awam belum disahkan. Project Owner membenarkan identiti tempatan bagi SHMO. Dalam SHMO-TASK-004, identiti tempatan, pengarang dan pembuat commit disahkan menggunakan Project Owner dan alamat noreply GitHub yang diluluskan. Konfigurasi global tidak berubah.
-- **ISSUE-003 — RESOLVED**. Dalam SHMO-TASK-003, `git ls-remote origin` gagal dengan kod 128 (`Could not resolve host: github.com`). Percubaan kedua dengan akses rangkaian terhad yang diluluskan berjaya dengan kod 0 tanpa rujukan. Project Owner meluluskan penyelesaian ini. Sambungan seterusnya dan push pertama berjaya.
+- **ISSUE-003 — RESOLVED**. Dalam SHMO-TASK-003, `git ls-remote origin` gagal dengan kod 128 (`Could not resolve host: github.com`). Percubaan kedua dengan akses rangkaian terhad yang diluluskan berjaya dengan kod 0 tanpa rujukan. Project Owner meluluskan penyelesaian ini. Sambungan seterusnya dan push pertama berjaya. Semasa TASK-015-RESUME, semakan baca sahaja GitHub tamat masa selepas kira-kira 75 saat. Cubaan semula terhad berjaya. Hanya satu push dibenarkan dan dilaksanakan.
 - **ISSUE-004 — RESOLVED**. Dalam SHMO-TASK-006, jarak kira-kira 0.042 unit diatasi menggunakan sempadan geometri sebenar. Ujian automatik susulan lulus. Tiada ruang jelas antara kubus dan grid semasa ujian pelayar SHMO-TASK-007.
 
 - **ISSUE-005 — RESOLVED**. Satu dimensi tertinggal. `new RoundedBoxGeometry(2, 2, 4, 0.09)` dibetulkan kepada `new RoundedBoxGeometry(2, 2, 2, 4, 0.09)`. Ukuran 2 × 2 × 2 unit, Y minimum 0 dan maksimum 2. Paparan pelayar dan regresi lulus dalam SHMO-TASK-007.
@@ -328,7 +363,18 @@ Geometri digital lulus semakan WA dalam TASK-014. Peraturan wajib dibezakan dari
 
 - **ISSUE-010 — RESOLVED**. Ujian bebas awal 58/66. Lapan semakan kelegaan sisi menjangka 419 mm. Lebar pivot terluar 158 mm memberikan kelegaan 418 mm. Pembetulan pada ujian pengesahan baharu sahaja menghasilkan 66/66 dan 220/220 keseluruhan. Geometri produksi, semakan sejarah dan toleransi angka kekal. Bukti kegagalan asal disimpan.
 
+- **ISSUE-011 — RESOLVED**. Kriteria 32, BP12 gagal pada baris 283. Hanya satu LF tambahan dibuang tanpa mengubah logik, toleransi atau semakan. SHA-256 diluluskan `2683a4629382dba3416df8fa3195e5114cec952702f6ff9705fc6204ba632642`. 288 hash lain kekal. Semakan Git lulus dengan kod 0.
+
+- **ISSUE-012 — RESOLVED**. Dalam TASK-016, matriks induk belum dikemas kini semasa ukuran putaran lutut. Pembetulan fungsi ukuran ujian baharu mengekalkan semakan asal dan geometri produksi. Ujian atlet lulus 47/47.
+
 ## Pemantauan teknikal
+
+TASK-017 · WATCH-001 MONITORING. JavaScript 571,287 bait (+8,963), gzip 145.42 kB (+3.44). Amaran asal 500 kB kekal.
+
+**WATCH-002 — MONITORING**. TASK-016, stadium 139 panggilan, 65,718 segi tiga, 14 geometri atlet dikongsi, 20 geometri renderer, tiga tekstur, 59.9757 FPS, P95 17.6 ms. TASK-017, stadium 147 panggilan, 70,198 segi tiga, 28 geometri dan tiga tekstur sebelum pratonton. Formasi 59.9981 FPS, P95 terburuk 17.7 ms. Sudut paparan berbeza.
+
+TASK-016 · WATCH-001 MONITORING. JavaScript 562,324 bait (+4,132), gzip 141.98 kB. Amaran 500 kB kekal.
+
 TASK-014 mengekalkan saiz TASK-013 dan amaran asal 500 kB.
 
 TASK-013 menghasilkan JavaScript 558,192 bait (+4,964), gzip 140.21 kB. Amaran 500 kB kekal aktif.
@@ -343,3 +389,73 @@ TASK-010 menghasilkan JavaScript 550,199 bait (+586), gzip 137.15 kB. Amaran 500
 
 ## Keputusan LOG-007 (sejarah sebelum penerimaan di SHMO-LOG-008)
 5/74 tugasan ditanda berdasarkan dokumentasi dan pengesahan pemilik (6.8%); 0 ujian teknikal. CP00: 5/5 checklist, menunggu penerimaan batasan audit (Manual Timekeeping Guidelines tambahan belum diperoleh; tiada semakan portal bebas). CP00 belum ditutup secara formal; CP01 NOT STARTED. Seterusnya pemilik terima baseline skop teras dan batasan, kemudian setup repo dan uji aplikasi asas. Tiada commit atau penerbitan dibuat.
+
+## CP03.04 — Keputusan TASK-019 diterima pemilik di bawah SHMO-LOG-055
+
+- D01 Mulberry32-v1 deterministic generator
+- D02 Default unsigned seed zero
+- D03 Uniform distribution across the approved range
+- D04 Ascending lane generation order
+- D05 Binary64 calculations without early-reaction epsilon
+- D06 Reaction parameters retained across reset
+- D07 Seed configuration restricted to IDLE
+- D08 First engine observation includes diagnostic snapshot reads
+- D09 Equal-time reaction snapshot caching
+- D10 Effective movement time exposed exclusively as a future model input
+- D11 Existing formation data and immutable positions reused
+- D12 Existing development inspector extended through its current refresh mechanism
+
+## CP03.05 — Keputusan TASK-020 diterima pemilik di bawah SHMO-LOG-057
+
+- D01 Separately derived deterministic motion seed
+- D02 `sprint-v1` parameter generation
+- D03 Provisional 12.0–13.2-second mathematical displacement targets
+- D04 Analytical velocity calibration through linear scaling
+- D05 Maximum 32 deterministic parameter attempts
+- D06 Six-second acceleration-to-endurance transition
+- D07 Stable `expm1` and small-time series calculations
+- D08 Analytical endurance inversion and acceleration bisection
+- D09 Separate immutable motion snapshot collection
+- D10 Preserve historical reaction and stationary reference records
+- D11 Visual root boundary X = 112 m
+- D12 Separate mathematical and bounded visualization velocities
+- D13 Initial 0.125-second equipment clearance transition
+- D14 Simplified 0.45-second drive-pose blending
+- D15 Provisional 0.235 m equipment-clearance envelope
+- D16 Isolated individual follow-camera inspection
+- D17 Side-follow and same-seed replay development controls
+- D18 Historical illustrative calibration retained as a separate reference scenario
+
+## SHMO Technical Baseline V0.3
+Stadium, Track, Athletes and Race Engine
+
+SHMO-LOG-059 mengesahkan penerimaan TASK-021 dan penutupan CP03.06 serta CP03. V0.3 ialah pencapaian pembangunan selepas V0.2. Simulator kekal V0.0 dan belum sedia untuk penerbitan.
+
+Stadium dan trek 100 m disahkan bersama lapan lorong, tanda trek dan lapan set blok. Lapan model bersendi mempunyai identiti, bib, lorong serta formasi statik dengan sentuhan mula yang disahkan. Jam perlumbaan menentukan gerakan bebas kadar bingkai. Benih menentukan reaksi dan parameter pecutan serta daya tahan kelajuan. Skop turut meliputi peralihan pelepasan sementara, kamera pemeriksaan pembangunan, pengesahan integrasi bebas, rekod integriti peribadi dan dokumentasi awam yang ditapis.
+
+ISSUE-001–014 RESOLVED. WATCH-001 dan WATCH-002 MONITORING. Kegagalan DNS sementara direkod di bawah ISSUE-003. Pembetulan alat ujian garisan mula dan semakan serialisasi TASK-021 diterima sebagai insiden ujian.
+
+Kaki masih menggelongsor dan atlet boleh terapung ketika pelepasan. Gaya larian belum lengkap. Biomekanik, taburan parameter atlet sebenar dan latensi visual belum disahkan. Pecutan mempunyai ketakselanjaran. Sampel perlanggaran terhad dan tiada bukti bebas perlanggaran secara berterusan. Isyarat mula rasmi, pengesanan torso rasmi, kamera hakim dan antara muka latihan belum dilaksanakan. Jam randik fizikal belum diuji, ujian peranti mudah alih fizikal belum lengkap dan semakan kebocoran memori jangka panjang terhad. Liputan pindaan peraturan terhad, tanpa pensijilan WA. Manifest SHA-256 tempatan tiada tandatangan luar.
+
+The Project Owner observed that the current athlete models move along the track without natural running-leg movement. Visible foot sliding and unnatural locomotion remain apparent.
+
+Pemilik menerima batas ini untuk tindakan CP07. CP03 menetapkan masa dan gerakan matematik sahaja. Peralihan pelepasan dan posisi memacu sementara. Animasi langkah terperinci belum dibina.
+
+### CP07 — Athlete Realism (NOT STARTED)
+
+Kriteria tambahan untuk tujuh tugas asal. Semua belum dilaksanakan atau dinilai. Jumlah kekal 74 tugas.
+
+| ID | Acceptance requirement |
+|---|---|
+| AR01 | Feet must not exhibit visually apparent unintended sliding across the track. |
+| AR02 | Arm and leg movements must alternate naturally during sprinting. |
+| AR03 | Step length and step frequency must correspond plausibly to authoritative athlete velocity. |
+| AR04 | Foot-ground contact must be visually convincing. |
+| AR05 | Flight phases must resemble actual sprint locomotion. |
+| AR06 | Transitions between running phases must be smooth. |
+| AR07 | Joint movement must not appear unnaturally robotic. |
+| AR08 | Athletes must exhibit plausible individual running-style variation. |
+| AR09 | Animated torso geometry must remain synchronized with finish-detection geometry. |
+| AR10 | Athletes must decelerate naturally after finishing. |
+| AR11 | Animation must not compromise authoritative Race Engine accuracy. |
+| AR12 | Project Owner visual acceptance is mandatory before formal CP07 closure. |

@@ -1,5 +1,43 @@
 # SHMO — Changelog
 
+## V1.33 — TASK-022
+
+LOG-057 menerima TASK-020 dan membenarkan TASK-021. LOG-058 merekodkan pengesahan teknikal. TASK-021 lulus dengan 136/136 kriteria, 25/25 subtugasan, 663/663 ujian, 72/72 kawalan negatif, 30/30 semakan pelayar dan 700/700 fail asal. Audit meliputi 8,040 profil, 47,472 pemerhatian geometri dan 9,984 perbandingan bingkai pada purata sekitar 59.997 FPS. Tiada perubahan tanpa izin atau perubahan kod pengeluaran dalam TASK-021.
+
+SHMO-LOG-059 menerima TASK-021. CP03.06 dan CP03 COMPLETED. Teknikal dan rasmi 23/74 (31.1%). SHMO Technical Baseline V0.3, simulator V0.0. CP04–CP10 NOT STARTED. AR01–AR12 untuk CP07 sahaja.
+
+ISSUE-001–014 RESOLVED. WATCH-001 dan WATCH-002 MONITORING. Kegagalan DNS sementara direkod di bawah ISSUE-003. Pembetulan alat ujian garisan mula dan semakan serialisasi TASK-021 diterima sebagai insiden ujian.
+
+Kaki masih menggelongsor dan atlet boleh terapung ketika pelepasan. Gaya larian belum lengkap. Biomekanik, taburan parameter atlet sebenar dan latensi visual belum disahkan. Pecutan mempunyai ketakselanjaran. Sampel perlanggaran terhad dan tiada bukti bebas perlanggaran secara berterusan. Isyarat mula rasmi, pengesanan torso rasmi, kamera hakim dan antara muka latihan belum dilaksanakan. Jam randik fizikal belum diuji, ujian peranti mudah alih fizikal belum lengkap dan semakan kebocoran memori jangka panjang terhad. Liputan pindaan peraturan terhad, tanpa pensijilan WA. Manifest SHA-256 tempatan tiada tandatangan luar.
+
+## V1.32 — TASK-021
+
+LOG-055 dan LOG-056 diselaraskan. TASK-020 lulus teknikal. 140/140 kriteria, 26/26 subtugasan, 493/493 sejarah + 81/81 baharu = 574/574 ujian, 25/25 kawalan negatif baharu (56/56 keseluruhan), 28/28 pelayar, 3/3 prestasi, 8,000/8,000 profil, 624/624 pemerhatian atlet-masa, 603/603 fail, sifar perubahan tanpa izin. CP03.05 COMPLETED atas kelulusan SHMO-LOG-057. Pemilik menerima 18 keputusan TASK-020, termasuk batas D13–D16 dan pembetulan kamera individu. ISSUE-001–014 RESOLVED. WATCH-001 dan WATCH-002 MONITORING. [CP03.06](docs/checkpoints/CP03.06/REGISTER.md) menunggu penerimaan rasmi. [Laporan integrasi V1.0](docs/SHMO_INTEGRATED_RACE_ENGINE_VERIFICATION_REPORT.md). Pengesahan integrasi sahaja. Kod pengeluaran tidak berubah.
+
+## V1.31 — TASK-020
+
+LOG-053 dan LOG-054 diselaraskan. TASK-019 lulus teknikal. 108/108 kriteria, 22/22 subtugasan, 423/423 sejarah + 70/70 baharu = 493/493, 14/14 kawalan negatif baharu, 24/24 pelayar, 5/5 seed, 24/24 sempadan, 104/104 perbandingan bingkai, 545/545 fail, sifar perubahan tanpa izin. CP03.04 COMPLETED di bawah kelulusan SHMO-LOG-055. Pemilik menerima 12 keputusan TASK-019, dapatan, pembetulan atribusi dan batas audit. [CP03.05](docs/checkpoints/CP03.05/REGISTER.md) IN PROGRESS. CP03.06 NOT STARTED. Pecutan eksponen, daya tahan kelajuan dan peralihan pose ringkas.
+
+## V1.30 — TASK-019
+
+LOG-050 ialah hasil teknikal. Kelulusan rasmi CP03.02 dan kebenaran TASK-018 datang daripada LOG-051. LOG-052 merekodkan hasil teknikal. TASK-018 lulus teknikal. 104/104 kriteria, 22/22 subtugasan, 346/346 sejarah + 77/77 baharu = 423/423 ujian, 9/9 kawalan negatif baharu, 24/24 pelayar, 42/42 jadual, 494/494 fail diakaunkan, sifar perubahan tanpa izin. CP03.03 COMPLETED. Pemilik menerima sepuluh keputusan sementara TASK-018 dan batas audit. [CP03.04](docs/checkpoints/CP03.04/REGISTER.md) IN PROGRESS. CP03.05–06 NOT STARTED. Model reaksi deterministik tanpa pergerakan. Manifest SHA-256 wajib.
+
+## V1.29 — TASK-018
+
+LOG-047–050. TASK-017 108/108, 24/24. Pemulihan 40/40, 15/15. 108 nilai dipulihkan, 333/333 sepadan. Ujian sejarah 346/346. Daftar CP03.02 dibetulkan daripada 12 kepada 13 fail. Jam monotonik dan enjin statik ditambah. CP03.02 COMPLETED. Pemilik menerima TASK-017, sepuluh keputusan sementara dan batas audit. ISSUE-001–013 RESOLVED tanpa pengecualian integriti. WATCH-001–002 MONITORING. [CP03.03](docs/checkpoints/CP03.03/REGISTER.md) IN PROGRESS. CP03.04–06 NOT STARTED. Manifest SHA-256 asal wajib disimpan dan disahkan sebelum pembangunan, diikuti perbandingan akhir.
+
+## 2027-01-02 — Blueprint V1.28 / SHMO-TASK-017
+
+CP03.01 COMPLETED. Pemilik menerima TASK-016, semua 18 keputusan sementara dan batas audit. Rujukan kelulusan SHMO-LOG-047 membenarkan CP03.02 sahaja. TASK-017 BLOCKED pada semakan integriti asal. CP03.03 NOT STARTED. [Daftar CP03.02](docs/checkpoints/CP03.02/REGISTER.md).
+
+LOG-045 dan LOG-046 diselaraskan. ISSUE-012 RESOLVED. WATCH-001 dan WATCH-002 MONITORING. Lapan identiti, bib dua muka, lorong dan posisi statik ke garisan. 267 ujian lama dan 79 ujian baharu lulus. 333 hash dilindungi sepadan sejak sambungan. Inventori awal dalam memori terputus, 108 perbandingan asal tidak boleh diulang. Kemajuan teknikal dan rasmi 18/74. Tiada staging, commit atau push.
+
+## 2027-01-02 — Blueprint V1.27 / SHMO-TASK-016
+
+CP02.01–CP02.06 COMPLETED. Pemilik menerima TASK-015 dan TASK-015-RESUME. V0.2 disimpan di GitHub dengan Blueprint V1.26. Hanya CP03.01 dibenarkan. TASK-016 PASSED — Pending Owner Acceptance. CP03.02 NOT STARTED. [Daftar CP03.01](docs/checkpoints/CP03.01/REGISTER.md).
+
+LOG-041 hingga LOG-044 diselaraskan. ISSUE-011 RESOLVED. WATCH-001 MONITORING. Lapan model berdiri berkongsi geometri dan bahan. Paparan Atlet tersedia dalam produksi, pemeriksa sendi hanya untuk pembangunan. Lulus 220 ujian lama, 47 ujian baharu dan 24 semakan pelayar. Teknikal 18/74 (24.3%), rasmi 17/74 (23.0%). Simulator V0.0 dan T01–T15 NOT RUN. Tiada commit atau push baharu.
+
 ## 2027-01-02 — Blueprint V1.26 / SHMO-TASK-015
 
 CP02.01–CP02.06 COMPLETED. Project Owner menerima TASK-014 dan menutup CP02. Environment Prototype V0.2 — Approved Technical Baseline. TASK-015 ialah tugas tambahan untuk menyimpan garis dasar tanpa mengubah jumlah 74 tugas. CP03 NOT STARTED.
